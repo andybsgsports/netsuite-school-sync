@@ -76,12 +76,12 @@ ATHLETIC_AD_ROLES = {
 REPS = [
     # Andy also gets IL schools (IHSA API) in his digest — only rep with IL.
     {"name": "Andrew Murray", "email": "andy@bsgsports.com",   "cc": None, "include_il": True},
-    {"name": "Jeff Howard",   "email": "howie@bsgsports.com",  "cc": None},
+    {"name": "Jeff Howard",   "email": "jeff@bsgsports.com",   "cc": None},
     {"name": "Tyler Fuhrman", "email": "tyler@bsgsports.com",  "cc": None},
     {"name": "Kyle Loughrin", "email": "kylel@bsgsports.com",  "cc": None},
     {"name": "Paul Speth",    "email": "paul@bsgsports.com",   "cc": "julie@bsgsports.com"},
     {"name": "John Viles",    "email": "johnv@bsgsports.com",  "cc": None},
-    {"name": "Jeff Wedvick",  "email": "wedge@bsgsports.com",  "cc": None},
+    {"name": "Jeff Wedvick",  "email": "jwedvick@msn.com",     "cc": None},
 ]
 
 GOOGLE_SHEET_ID_MAIN = os.environ.get("GOOGLE_SHEET_ID", "")  # for IL_Schools tab
