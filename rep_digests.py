@@ -669,7 +669,8 @@ def send_email(rep, subject, body, xlsx_bytes, xlsx_name):
       DIGESTS_OVERRIDE_TO set  -> all emails go there, subject gets [NEW SYS] tag
                                   (shadow mode for parallel validation)
       DRY_RUN=1                -> all emails go to GMAIL_USER, labeled [DRY RUN]
-      otherwise (true live)    -> rep's actual email + CC
+      otherwise                -> Andy's work address only (never a rep: this
+                                  job sends from Gmail; Andy, 2026-11-30)
     """
     gmail_user = os.environ.get("GMAIL_USER", "")
     gmail_pw = os.environ.get("GMAIL_APP_PASSWORD", "")
@@ -698,9 +699,18 @@ def send_email(rep, subject, body, xlsx_bytes, xlsx_name):
             + "]\n\n" + body
         )
     else:
-        to_addr = rep["email"]
-        cc_addr = rep.get("cc")
-        bcc_addr = gmail_user  # true live: BCC andy so he sees each rep's email
+        # Andy, 2026-11-30: this job sends from the Gmail account, and the
+        # Gmail address must never appear on email to a rep. So it never
+        # sends to a rep directly: with no override set, every digest goes
+        # to Andy's work address (the "Andrew Murray" entry in REPS).
+        to_addr = next(r["email"] for r in REPS if r["name"] == "Andrew Murray")
+        cc_addr = None
+        bcc_addr = None
+        body = (
+            f"(Sent to Andy only; would have gone to {rep['email']}"
+            + (f", CC {rep['cc']}" if rep.get("cc") else "")
+            + ".)\n\n" + body
+        )
 
     msg = EmailMessage()
     msg["From"] = gmail_user
