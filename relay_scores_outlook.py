@@ -25,8 +25,9 @@ Usage:
                                                    # once at setup so old test
                                                    # batches are never relayed)
     --since-hours N   only consider emails received in the last N hours
-                      (default 36: covers Monday 7 AM email for a Monday or
-                      Tuesday run, ignores older test batches)
+                      (default 168 = one week, so an email GitHub delivers
+                      after the Monday run is still relayed on the next
+                      run; relayed emails are tagged, never sent twice)
 """
 
 import argparse
@@ -40,24 +41,25 @@ CC_FOR = {
     "paul@bsgsports.com": "julie@bsgsports.com",
 }
 
-SCRIPT_VERSION = "2026-09-28i"           # printed at startup so we know which copy is running
+SCRIPT_VERSION = "2026-11-30a"           # printed at startup so we know which copy is running
 SENDER_ADDRESS = "andy@bsgsports.com"     # account to send from
-# TEST MODE: while set, every relay (including the Monday scheduled run) is
-# delivered to this address instead of the reps. Set to None to go live.
-TEST_TO = "andy@bsgsports.com"
+# TEST MODE: while set to an address, every relay (including the Monday
+# scheduled run) is delivered to that address instead of the reps.
+# LIVE since 2026-11-30 (Andy): None = each email goes to its rep.
+TEST_TO = None
 RELAYED_CATEGORY = "Scores Relayed"
 # Address the GitHub job sends from. Only mail from here is ever relayed.
 GITHUB_SENDER = "andybsgsports@gmail.com"
 
-# Rep name (front of the subject) -> rep address. Mirrors REPS in
-# rep_digests.py. Andy's own digest is not listed, so it is never relayed.
+# Rep name (front of the subject) -> rep address. Addresses confirmed by
+# Andy 2026-11-30 (same ones the WIAA scrapers use). Andy's own digest is not listed, so it is never relayed.
 REP_EMAILS = {
-    "jeff howard":   "howie@bsgsports.com",
+    "jeff howard":   "jeff@bsgsports.com",
     "tyler fuhrman": "tyler@bsgsports.com",
     "kyle loughrin": "kylel@bsgsports.com",
     "paul speth":    "paul@bsgsports.com",
     "john viles":    "johnv@bsgsports.com",
-    "jeff wedvick":  "wedge@bsgsports.com",
+    "jeff wedvick":  "jwedvick@msn.com",
 }
 
 # Old tagged form "[TEST → rep@...] Name — School Scores — ..." (still accepted)
@@ -375,7 +377,7 @@ def main():
                     help="send the relays to this address instead of the reps")
     ap.add_argument("--mark-existing", action="store_true",
                     help="tag all current matches as relayed without sending")
-    ap.add_argument("--since-hours", type=float, default=36)
+    ap.add_argument("--since-hours", type=float, default=168)
     ap.add_argument("--debug", action="store_true",
                     help="list accounts, folders and recent subjects scanned")
     ap.add_argument("--wait-minutes", type=float, default=5,
