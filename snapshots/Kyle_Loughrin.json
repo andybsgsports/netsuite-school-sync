@@ -1,6 +1,6 @@
 {
   "rep": "Kyle Loughrin",
-  "updated": "2026-11-30T10:27:01.095692Z",
+  "updated": "2026-12-01T18:02:11.489439Z",
   "records": [
     {
       "school": "Algoma High School",
@@ -388,14 +388,6 @@
     },
     {
       "school": "Appleton East High School",
-      "email": "JAMESJARRIUS@aasd.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Boys Football",
-      "first": "Jarrius",
-      "last": "James"
-    },
-    {
-      "school": "Appleton East High School",
       "email": "jgreuel18@gmail.com",
       "role": "Head Coach",
       "sport": "Boys & Girls Wrestling",
@@ -452,27 +444,11 @@
     },
     {
       "school": "Appleton East High School",
-      "email": "phengxiong17@gmail.com",
-      "role": "Head Coach",
-      "sport": "Boys Volleyball",
-      "first": "Pheng",
-      "last": "Xiong"
-    },
-    {
-      "school": "Appleton East High School",
       "email": "rverkins@affinityhealth.org",
       "role": "Head Coach",
       "sport": "Boys Tennis",
       "first": "Bob",
       "last": "Verkins"
-    },
-    {
-      "school": "Appleton East High School",
-      "email": "scottswanson98@gmail.com",
-      "role": "Head Coach",
-      "sport": "Boys Baseball",
-      "first": "Scott",
-      "last": "Swanson"
     },
     {
       "school": "Appleton East High School",
@@ -749,7 +725,7 @@
     {
       "school": "Appleton North High School",
       "email": "wernernathan@aasd.k12.wi.us",
-      "role": "Assistant Athletic Director",
+      "role": "Principal",
       "sport": "",
       "first": "Nate",
       "last": "Werner"
@@ -7532,6 +7508,14 @@
     },
     {
       "school": "Pulaski High School",
+      "email": "ddprentice@pulaskischools.org",
+      "role": "Head Coach",
+      "sport": "Girls Lacrosse-Girls",
+      "first": "Doug",
+      "last": "Prentice"
+    },
+    {
+      "school": "Pulaski High School",
       "email": "hockeymb@hotmail.com",
       "role": "Head Coach",
       "sport": "Girls Hockey",
@@ -7553,14 +7537,6 @@
       "sport": "Girls Golf",
       "first": "John",
       "last": "Heinz"
-    },
-    {
-      "school": "Pulaski High School",
-      "email": "jjjudkins@pulaskischools.org",
-      "role": "Head Coach",
-      "sport": "Girls Lacrosse-Girls",
-      "first": "Jon",
-      "last": "Judkins"
     },
     {
       "school": "Pulaski High School",
@@ -10102,7 +10078,7 @@
       "school": "West De Pere High School",
       "email": "schnnj10@gmail.com",
       "role": "Head Coach",
-      "sport": "Boys Wrestling",
+      "sport": "Girls Wrestling",
       "first": "Nick",
       "last": "Schneider"
     },
