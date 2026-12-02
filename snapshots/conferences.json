@@ -1,6 +1,6 @@
 {
  "year": "2026",
- "built": "2026-11-01T16:49:46+00:00",
+ "built": "2026-12-02T07:48:02+00:00",
  "conferences": {
   "1535:5324": {
    "sport": "Boys Baseball",
@@ -1217,13 +1217,12 @@
    "sport": "Girls Basketball",
    "conference": "Lakeland - East",
    "teams": {
+    "142085": "Birchwood/Winter",
     "142089": "Bruce",
     "142097": "Cornell",
     "142106": "Flambeau",
     "142121": "Lake Holcombe",
-    "142132": "New Auburn",
-    "142085": "Winter",
-    "142171": "Winter"
+    "142132": "New Auburn"
    }
   },
   "1547:5338": {
@@ -1324,20 +1323,6 @@
     "141975": "Watertown Luther Prep"
    }
   },
-  "1547:5342": {
-   "sport": "Girls Basketball",
-   "conference": "Milwaukee City",
-   "teams": {
-    "155290": "Milwaukee Hamilton/Audubon Technology"
-   }
-  },
-  "1547:4002": {
-   "sport": "Girls Basketball",
-   "conference": "Milwaukee City (Blackbourn)",
-   "teams": {
-    "153862": "Milwaukee Washington"
-   }
-  },
   "1547:5406": {
    "sport": "Girls Basketball",
    "conference": "Milwaukee City-Blue",
@@ -1347,8 +1332,11 @@
     "150094": "Milwaukee Juneau",
     "141844": "Milwaukee Madison",
     "150093": "Milwaukee Marshall",
+    "141845": "Milwaukee North",
+    "140088": "Milwaukee Pulaski/Carmen Southgate",
     "141784": "Milwaukee South",
-    "141785": "Milwaukee Vincent",
+    "153862": "Milwaukee Washington",
+    "153870": "Milwaukee WI Conservatory of Lifelong Learning",
     "141945": "Obama SCTE"
    }
   },
@@ -1357,11 +1345,13 @@
    "conference": "Milwaukee City-Gold",
    "teams": {
     "142019": "Golda Meir",
+    "139790": "Milwaukee Bradley Tech/Milwaukee Arts",
+    "155290": "Milwaukee Hamilton/Audubon Technology",
     "141781": "Milwaukee King",
-    "141845": "Milwaukee North",
     "141783": "Milwaukee Reagan",
     "141782": "Milwaukee Riverside",
-    "141939": "Milwaukee School of Languages"
+    "141939": "Milwaukee School of Languages",
+    "141785": "Milwaukee Vincent"
    }
   },
   "1547:607": {
@@ -1617,7 +1607,6 @@
    "conference": "Trailways - East",
    "teams": {
     "142094": "Central Wisconsin Christian",
-    "142012": "Dodgeland/Hustisford",
     "142117": "Dodgeland/Hustisford",
     "142021": "Horicon",
     "142032": "Lourdes Academy",
@@ -2101,14 +2090,13 @@
    "sport": "Boys Basketball",
    "conference": "Lakeland - East",
    "teams": {
+    "141641": "Birchwood/Winter",
     "141645": "Bruce",
     "141653": "Cornell",
     "141662": "Flambeau",
     "141677": "Lake Holcombe",
     "141690": "New Auburn",
-    "141696": "Northwood",
-    "141641": "Winter",
-    "141739": "Winter"
+    "141696": "Northwood"
    }
   },
   "1536:5338": {
@@ -2210,22 +2198,16 @@
     "141527": "Watertown Luther Prep"
    }
   },
-  "1536:5342": {
-   "sport": "Boys Basketball",
-   "conference": "Milwaukee City",
-   "teams": {
-    "155667": "Carmen Southgate",
-    "155171": "Milwaukee Pulaski"
-   }
-  },
   "1536:5734": {
    "sport": "Boys Basketball",
    "conference": "Milwaukee City - White",
    "teams": {
+    "155667": "Carmen Southgate",
     "141394": "Milwaukee Arts",
     "146886": "Milwaukee Bay View",
     "146766": "Milwaukee Madison",
-    "141335": "Milwaukee South",
+    "155171": "Milwaukee Pulaski",
+    "141336": "Milwaukee Vincent",
     "146897": "Milwaukee WI Conservatory of Lifelong Learning",
     "141495": "Obama SCTE"
    }
@@ -2236,10 +2218,10 @@
    "teams": {
     "147873": "Audubon Technology",
     "141571": "Golda Meir",
-    "146540": "Milwaukee Juneau",
+    "146765": "Milwaukee Marshall",
     "146539": "Milwaukee Reagan",
+    "141334": "Milwaukee Riverside",
     "146853": "Milwaukee School of Languages",
-    "141336": "Milwaukee Vincent",
     "141397": "Milwaukee Washington"
    }
   },
@@ -2250,10 +2232,10 @@
     "146764": "Carmen Northwest",
     "141332": "Milwaukee Bradley Tech",
     "147872": "Milwaukee Hamilton",
+    "146540": "Milwaukee Juneau",
     "141333": "Milwaukee King",
-    "146765": "Milwaukee Marshall",
     "141396": "Milwaukee North",
-    "141334": "Milwaukee Riverside"
+    "141335": "Milwaukee South"
    }
   },
   "1536:607": {
@@ -2510,7 +2492,6 @@
     "141650": "Central Wisconsin Christian",
     "141564": "Dodgeland/Hustisford",
     "141573": "Horicon",
-    "141671": "Hustisford",
     "141584": "Lourdes Academy",
     "141697": "Oakfield",
     "141731": "Valley Christian (Oshkosh)",
@@ -12584,19 +12565,13 @@
    "teams": {
     "151323": "Augustine Prep South",
     "155967": "Brown Deer",
+    "146445": "Dominican",
     "147166": "Greenfield",
     "153965": "Martin Luther",
     "142925": "Shorewood",
     "154682": "South Milwaukee/Milwaukee Reagan/Saint Thomas More",
     "139240": "West Allis Central/West Allis Hale",
     "147167": "Whitnall"
-   }
-  },
-  "1545:5389": {
-   "sport": "Boys Volleyball",
-   "conference": "Woodland-East",
-   "teams": {
-    "146445": "Dominican"
    }
   },
   "1560:5324": {
@@ -14461,13 +14436,12 @@
   "142152": "1547:5345",
   "155300": "1547:5345",
   "141800": "1547:5358",
+  "142085": "1547:5337",
   "142089": "1547:5337",
   "142097": "1547:5337",
   "142106": "1547:5337",
   "142121": "1547:5337",
   "142132": "1547:5337",
-  "142085": "1547:5337",
-  "142171": "1547:5337",
   "142108": "1547:5338",
   "142020": "1547:5338",
   "142126": "1547:5338",
@@ -14524,22 +14498,25 @@
   "141962": "1547:642",
   "141972": "1547:642",
   "141975": "1547:642",
-  "155290": "1547:5342",
-  "153862": "1547:4002",
   "141908": "1547:5406",
   "146926": "1547:5406",
   "150094": "1547:5406",
   "141844": "1547:5406",
   "150093": "1547:5406",
+  "141845": "1547:5406",
+  "140088": "1547:5406",
   "141784": "1547:5406",
-  "141785": "1547:5406",
+  "153862": "1547:5406",
+  "153870": "1547:5406",
   "141945": "1547:5406",
   "142019": "1547:5371",
+  "139790": "1547:5371",
+  "155290": "1547:5371",
   "141781": "1547:5371",
-  "141845": "1547:5371",
   "141783": "1547:5371",
   "141782": "1547:5371",
   "141939": "1547:5371",
+  "141785": "1547:5371",
   "141988": "1547:607",
   "141826": "1547:607",
   "141831": "1547:607",
@@ -14669,7 +14646,6 @@
   "155280": "1547:5332",
   "155296": "1547:5332",
   "142094": "1547:5348",
-  "142012": "1547:5348",
   "142117": "1547:5348",
   "142021": "1547:5348",
   "142032": "1547:5348",
@@ -14937,14 +14913,13 @@
   "149567": "1536:5345",
   "141420": "1536:5345",
   "141351": "1536:5358",
+  "141641": "1536:5337",
   "141645": "1536:5337",
   "141653": "1536:5337",
   "141662": "1536:5337",
   "141677": "1536:5337",
   "141690": "1536:5337",
   "141696": "1536:5337",
-  "141641": "1536:5337",
-  "141739": "1536:5337",
   "141664": "1536:5338",
   "141572": "1536:5338",
   "141682": "1536:5338",
@@ -15002,28 +14977,28 @@
   "141513": "1536:642",
   "141524": "1536:642",
   "141527": "1536:642",
-  "155667": "1536:5342",
-  "155171": "1536:5342",
+  "155667": "1536:5734",
   "141394": "1536:5734",
   "146886": "1536:5734",
   "146766": "1536:5734",
-  "141335": "1536:5734",
+  "155171": "1536:5734",
+  "141336": "1536:5734",
   "146897": "1536:5734",
   "141495": "1536:5734",
   "147873": "1536:5406",
   "141571": "1536:5406",
-  "146540": "1536:5406",
+  "146765": "1536:5406",
   "146539": "1536:5406",
+  "141334": "1536:5406",
   "146853": "1536:5406",
-  "141336": "1536:5406",
   "141397": "1536:5406",
   "146764": "1536:5371",
   "141332": "1536:5371",
   "147872": "1536:5371",
+  "146540": "1536:5371",
   "141333": "1536:5371",
-  "146765": "1536:5371",
   "141396": "1536:5371",
-  "141334": "1536:5371",
+  "141335": "1536:5371",
   "141540": "1536:607",
   "141377": "1536:607",
   "141382": "1536:607",
@@ -15160,7 +15135,6 @@
   "141650": "1536:5348",
   "141564": "1536:5348",
   "141573": "1536:5348",
-  "141671": "1536:5348",
   "141584": "1536:5348",
   "141697": "1536:5348",
   "141731": "1536:5348",
@@ -20254,13 +20228,13 @@
   "154057": "1545:624",
   "151323": "1545:4003",
   "155967": "1545:4003",
+  "146445": "1545:4003",
   "147166": "1545:4003",
   "153965": "1545:4003",
   "142925": "1545:4003",
   "154682": "1545:4003",
   "139240": "1545:4003",
   "147167": "1545:4003",
-  "146445": "1545:5389",
   "155494": "1560:5324",
   "147287": "1560:5324",
   "150713": "1560:600",
