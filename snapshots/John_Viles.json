@@ -1,6 +1,6 @@
 {
   "rep": "John Viles",
-  "updated": "2026-12-01T18:04:47.087467Z",
+  "updated": "2026-12-02T23:18:47.132030Z",
   "records": [
     {
       "school": "Cambria Friesland High School",
@@ -5409,6 +5409,14 @@
       "sport": "Boys & Girls Soccer",
       "first": "Matt",
       "last": "Smallish"
+    },
+    {
+      "school": "Ripon High School",
+      "email": "soerensd@ripon.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Girls Wrestling",
+      "first": "Deven",
+      "last": "Soerens"
     },
     {
       "school": "Ripon High School",

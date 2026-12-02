@@ -1,6 +1,6 @@
 {
   "rep": "Andrew Murray",
-  "updated": "2026-12-01T17:57:41.496185Z",
+  "updated": "2026-12-02T23:12:15.679557Z",
   "records": [
     {
       "school": "Auburn High School",
@@ -3526,7 +3526,7 @@
       "school": "Greenfield High School",
       "email": "bmajewski@greenfield.k12.wi.us",
       "role": "Head Coach",
-      "sport": "Boys & Girls Wrestling",
+      "sport": "Boys Wrestling",
       "first": "Brian",
       "last": "Majewski"
     },
@@ -3590,7 +3590,7 @@
       "school": "Greenfield High School",
       "email": "jquinlan@greenfield.k12.wi.us",
       "role": "Head Coach",
-      "sport": "Boys Wrestling",
+      "sport": "Boys & Girls Wrestling",
       "first": "John",
       "last": "Quinlan"
     },
@@ -5174,7 +5174,7 @@
       "school": "Kenosha Bradford High School",
       "email": "mcfisher@kusd.edu",
       "role": "Head Coach",
-      "sport": "Boys & Girls Swimming Diving",
+      "sport": "Boys Swimming & Diving",
       "first": "Meghan",
       "last": "Fisher"
     },
