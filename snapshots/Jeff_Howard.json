@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Howard",
-  "updated": "2026-12-02T23:13:20.118738Z",
+  "updated": "2026-12-04T02:28:42.926996Z",
   "records": [
     {
       "school": "Albany High School",
@@ -2500,6 +2500,14 @@
     },
     {
       "school": "Monroe High School",
+      "email": "jacobteasdale@monroe.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Boys Soccer",
+      "first": "Jake",
+      "last": "Teasdale"
+    },
+    {
+      "school": "Monroe High School",
       "email": "jeriamyjackson@monroe.k12.wi.us",
       "role": "Principal",
       "sport": "",
@@ -2545,14 +2553,6 @@
       "sport": "Boys & Girls Tennis",
       "first": "Matt",
       "last": "Bordner"
-    },
-    {
-      "school": "Monroe High School",
-      "email": "matthewcoplien@monroe.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Boys Soccer",
-      "first": "Matt",
-      "last": "Coplien"
     },
     {
       "school": "Monroe High School",
@@ -4646,7 +4646,7 @@
       "school": "Waunakee School District",
       "email": "MarkNatzke@waunakee.k12.wi.us",
       "role": "Head Coach",
-      "sport": "Boys & Girls Wrestling",
+      "sport": "Boys Wrestling",
       "first": "Mark",
       "last": "Natzke"
     },
@@ -4705,6 +4705,14 @@
       "sport": "",
       "first": "Steve",
       "last": "Erato - Game Manager"
+    },
+    {
+      "school": "Waunakee School District",
+      "email": "tannerweber@waunakee.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Girls Wrestling",
+      "first": "Tanner",
+      "last": "Weber"
     },
     {
       "school": "Waunakee School District",

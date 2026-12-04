@@ -1,6 +1,6 @@
 {
   "rep": "Kyle Loughrin",
-  "updated": "2026-12-02T23:16:36.269209Z",
+  "updated": "2026-12-04T02:31:56.666327Z",
   "records": [
     {
       "school": "Algoma High School",
@@ -3228,6 +3228,14 @@
     },
     {
       "school": "Green Bay East High School",
+      "email": "jasrenaski@gbaps.org",
+      "role": "Head Coach",
+      "sport": "Girls Wrestling",
+      "first": "Julie",
+      "last": "Srenaski"
+    },
+    {
+      "school": "Green Bay East High School",
       "email": "jhnash@gbaps.org",
       "role": "Head Coach",
       "sport": "Boys Soccer",
@@ -3249,14 +3257,6 @@
       "sport": "Boys Swimming & Diving",
       "first": "Terry",
       "last": "Kreuser"
-    },
-    {
-      "school": "Green Bay East High School",
-      "email": "klarbour@gbaps.org",
-      "role": "Head Coach",
-      "sport": "Boys Track and Field",
-      "first": "Kenneth",
-      "last": "Arbour"
     },
     {
       "school": "Green Bay East High School",
@@ -3652,6 +3652,14 @@
     },
     {
       "school": "Green Bay Southwest High School",
+      "email": "jasrenaski@gbaps.org",
+      "role": "Head Coach",
+      "sport": "Girls Wrestling",
+      "first": "Julie",
+      "last": "Srenaski"
+    },
+    {
+      "school": "Green Bay Southwest High School",
       "email": "jay.draves@gmail.com",
       "role": "Head Coach",
       "sport": "Boys & Girls Soccer",
@@ -3825,6 +3833,14 @@
       "sport": "Girls Hockey",
       "first": "Mike",
       "last": "Buchan"
+    },
+    {
+      "school": "Green Bay West High School",
+      "email": "jasrenaski@gbaps.org",
+      "role": "Head Coach",
+      "sport": "Girls Wrestling",
+      "first": "Julie",
+      "last": "Srenaski"
     },
     {
       "school": "Green Bay West High School",
@@ -5756,19 +5772,19 @@
     },
     {
       "school": "Menasha High School",
+      "email": "SloweyD@mjsd.k12.wi.us",
+      "role": "Superintendent",
+      "sport": "",
+      "first": "Dan",
+      "last": "Slowey"
+    },
+    {
+      "school": "Menasha High School",
       "email": "wohlrabefritscht@mjsd.k12.wi.us",
       "role": "Head Coach",
       "sport": "Boys & Girls Track and Field",
       "first": "Tristan",
       "last": "Wohlrabe-Fritsch"
-    },
-    {
-      "school": "Menasha High School",
-      "email": "ZimmermanM@mjsd.k12.wi.us",
-      "role": "Superintendent",
-      "sport": "",
-      "first": "Matt",
-      "last": "Zimmerman"
     },
     {
       "school": "Menominee Indian High School",
@@ -7513,6 +7529,14 @@
       "sport": "Girls Lacrosse-Girls",
       "first": "Doug",
       "last": "Prentice"
+    },
+    {
+      "school": "Pulaski High School",
+      "email": "dehoye@pulaskischools.org",
+      "role": "Head Coach",
+      "sport": "Boys Lacrosse-Boys",
+      "first": "Dustin",
+      "last": "Hoye"
     },
     {
       "school": "Pulaski High School",
