@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Howard",
-  "updated": "2026-12-04T02:28:42.926996Z",
+  "updated": "2026-12-05T09:41:12.485236Z",
   "records": [
     {
       "school": "Albany High School",
@@ -836,6 +836,14 @@
     },
     {
       "school": "Black Hawk High School",
+      "email": "behbra@blackhawk.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Boys Football",
+      "first": "Brandon",
+      "last": "Behlke"
+    },
+    {
+      "school": "Black Hawk High School",
       "email": "bredes@blackhawk.k12.wi.us",
       "role": "Head Coach",
       "sport": "Boys Football",
@@ -1081,14 +1089,6 @@
       "sport": "Boys Golf",
       "first": "Tommy",
       "last": "Meier"
-    },
-    {
-      "school": "Cassville High School",
-      "email": "cassville92@gmail.com",
-      "role": "Head Coach",
-      "sport": "Boys Basketball",
-      "first": "Don",
-      "last": "Adams"
     },
     {
       "school": "Cassville High School",
@@ -3305,14 +3305,6 @@
       "sport": "Girls Wrestling",
       "first": "Jacob",
       "last": "Zizis"
-    },
-    {
-      "school": "Potosi High School",
-      "email": "cassville92@gmail.com",
-      "role": "Head Coach",
-      "sport": "Boys Basketball",
-      "first": "Don",
-      "last": "Adams"
     },
     {
       "school": "Potosi High School",

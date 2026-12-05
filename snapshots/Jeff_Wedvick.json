@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Wedvick",
-  "updated": "2026-12-04T02:34:52.761425Z",
+  "updated": "2026-12-05T09:47:23.826869Z",
   "records": [
     {
       "school": "Arrowhead High School",
@@ -1612,19 +1612,19 @@
     },
     {
       "school": "Grafton High School",
+      "email": "jackie.rief@gmail.com",
+      "role": "Head Coach",
+      "sport": "Girls Softball",
+      "first": "Jackie",
+      "last": "Boklewski"
+    },
+    {
+      "school": "Grafton High School",
       "email": "Jason.GHSGirlsSoccer@gmail.com",
       "role": "Head Coach",
       "sport": "Girls Soccer",
       "first": "Jason",
       "last": "Rogers"
-    },
-    {
-      "school": "Grafton High School",
-      "email": "jfreeze@grafton.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Girls Softball",
-      "first": "Jasmine",
-      "last": "Freeze"
     },
     {
       "school": "Grafton High School",
