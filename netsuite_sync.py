@@ -1153,6 +1153,41 @@ def _find_person_anywhere_via_suiteql(email="", first="", last="", exclude_id=No
     return by_email or by_name
 
 
+def _find_card_by_email_anywhere(email):
+    """A person's existing contact card on ANY customer, matched by EMAIL
+    ONLY (never by name -- two different people can share a name). Used
+    right before a create so a coach who leaves School A and is hired at
+    School B under the same email keeps ONE card that is attached to School
+    B, instead of getting a second contact record.
+
+    Prefers an active card (lowest id = oldest). Failing that, the newest
+    inactive card that is not a retired "(dup " record -- a mover whose old
+    school was processed first has already been inactivated there.
+    Returns (contact_id, was_inactive), or (None, False) when the email is
+    blank, nothing matches, or SuiteQL is unavailable."""
+    em = str(email or "").strip().lower().replace("'", "''")
+    if not em:
+        return None, False
+    rows = ns_suiteql(
+        f"SELECT id, lastname, isinactive FROM contact WHERE LOWER(email) = '{em}'",
+        limit=200)
+    active, inactive = [], []
+    for row in rows:
+        cid = str(row.get("id") or "").strip()
+        if not cid.isdigit():
+            continue
+        if str(row.get("isinactive") or "F").strip().upper() == "T":
+            if "(dup " not in (row.get("lastname") or ""):
+                inactive.append(int(cid))
+        else:
+            active.append(int(cid))
+    if active:
+        return str(min(active)), False
+    if inactive:
+        return str(max(inactive)), True
+    return None, False
+
+
 def ensure_attached(contact_id, customer_id):
     """Make sure `contact_id` appears on `customer_id`'s Relationships >
     Contacts (contactRoles) — attaching via the RESTlet when it doesn't.
@@ -1483,6 +1518,40 @@ def sync_contact(customer_id, school_name, contact_row, school_info, shared=Fals
         # (The shared-person anywhere/attach pre-check now runs above,
         # before the externalId lookup, so a co-op coach never reaches this
         # create with an existing card somewhere else.)
+
+        # Same EMAIL already on a card at another customer: the person
+        # changed schools (left School A, hired at School B). Never create a
+        # second contact for them -- attach the existing card to this school
+        # and refresh its fields. Its primary company is left alone; the old
+        # school's Sync=N row detaches it there (push_only's departure
+        # branch sees the email still Sync=Y here). An attach that fails
+        # returns None so the row is retried next run rather than duplicated.
+        if email and restlet_available():
+            moved_id, was_inactive = _find_card_by_email_anywhere(email)
+            if moved_id:
+                body_moved = {
+                    "firstName": first, "lastName": last, "email": email,
+                    "title":     _safe_title(role),
+                    "comments":  f"{state} | Auto-synced by School Sync",
+                }
+                if was_inactive:
+                    body_moved["isInactive"] = False
+                r = ns_patch(f"contact/{moved_id}", body_moved)
+                if r.status_code != 204:
+                    print(f"  [NS] WARN: existing card {moved_id} for {email} "
+                          f"didn't PATCH ({r.status_code} {r.text[:200]})")
+                elif was_inactive:
+                    inactive_contact_ids().pop(str(moved_id), None)
+                if ensure_attached(moved_id, customer_id):
+                    print(f"  [NS] Same email already in NetSuite -- attached existing "
+                          f"Contact: {first} {last} (ID: {moved_id}"
+                          f"{', reactivated' if was_inactive and r.status_code == 204 else ''}) "
+                          f"to customer {customer_id}; no new contact created")
+                    return moved_id
+                print(f"  [NS] WARN: {first} {last} ({email}) already has Contact "
+                      f"{moved_id} but it could not be attached to customer "
+                      f"{customer_id} -- not creating a duplicate; will retry next run")
+                return None
 
         # Create fresh — include company as the primary link.
         r = ns_post("contact", body_create)
