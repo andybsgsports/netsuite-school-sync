@@ -1,6 +1,6 @@
 {
   "rep": "Kyle Loughrin",
-  "updated": "2026-12-07T10:26:53.644169Z",
+  "updated": "2026-12-08T12:18:41.748910Z",
   "records": [
     {
       "school": "Algoma High School",
@@ -4892,6 +4892,14 @@
     },
     {
       "school": "Kimberly High School",
+      "email": "jweinzetl@kimberly.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Boys Wrestling",
+      "first": "Jordan",
+      "last": "Weinzetl"
+    },
+    {
+      "school": "Kimberly High School",
       "email": "kcerroni@kimberly.k12.wi.us",
       "role": "Head Coach",
       "sport": "Boys Basketball",
@@ -5025,14 +5033,6 @@
       "sport": "Boys Hockey",
       "first": "Todd",
       "last": "Murphy"
-    },
-    {
-      "school": "Kimberly High School",
-      "email": "wiscowrestler@outlook.com",
-      "role": "Head Coach",
-      "sport": "Boys Wrestling",
-      "first": "Jordan",
-      "last": "Weinzetl"
     },
     {
       "school": "Lena High School",

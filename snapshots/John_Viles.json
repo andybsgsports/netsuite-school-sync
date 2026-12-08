@@ -1,6 +1,6 @@
 {
   "rep": "John Viles",
-  "updated": "2026-12-07T10:28:59.777645Z",
+  "updated": "2026-12-08T12:20:48.938222Z",
   "records": [
     {
       "school": "Cambria Friesland High School",
@@ -6588,6 +6588,14 @@
     },
     {
       "school": "Sun Prairie West High School",
+      "email": "idorton@sunprairieschools.org",
+      "role": "Head Coach",
+      "sport": "Girls Lacrosse-Girls",
+      "first": "Isabel",
+      "last": "Orton"
+    },
+    {
+      "school": "Sun Prairie West High School",
       "email": "jeoconn@sunprairieschools.org",
       "role": "Head Coach",
       "sport": "Boys Football",
@@ -6681,14 +6689,6 @@
       "sport": "Girls Soccer",
       "first": "Nick",
       "last": "Hanson"
-    },
-    {
-      "school": "Sun Prairie West High School",
-      "email": "pcander@sunprairieschools.org",
-      "role": "Head Coach",
-      "sport": "Girls Lacrosse-Girls",
-      "first": "Patrick",
-      "last": "Anderson"
     },
     {
       "school": "Sun Prairie West High School",

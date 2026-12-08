@@ -1,6 +1,6 @@
 {
   "rep": "Paul Speth",
-  "updated": "2026-12-07T10:27:30.339408Z",
+  "updated": "2026-12-08T12:19:19.654252Z",
   "records": [
     {
       "school": "Adams Friendship High School",
@@ -2388,6 +2388,14 @@
     },
     {
       "school": "Sun Prairie East High School",
+      "email": "idorton@sunprairieschools.org",
+      "role": "Head Coach",
+      "sport": "Girls Lacrosse-Girls",
+      "first": "Isabel",
+      "last": "Orton"
+    },
+    {
+      "school": "Sun Prairie East High School",
       "email": "jaertel@sunprairieschools.org",
       "role": "Principal",
       "sport": "",
@@ -2428,6 +2436,14 @@
     },
     {
       "school": "Sun Prairie East High School",
+      "email": "jrbrehm@sunprairieschools.org",
+      "role": "Head Coach",
+      "sport": "Boys Swimming & Diving",
+      "first": "Jacob",
+      "last": "Brehmer"
+    },
+    {
+      "school": "Sun Prairie East High School",
       "email": "kadesel@sunprairieschools.org",
       "role": "AD Admin Assistant",
       "sport": "",
@@ -2465,14 +2481,6 @@
       "sport": "Girls Soccer",
       "first": "Matt",
       "last": "Cleveland"
-    },
-    {
-      "school": "Sun Prairie East High School",
-      "email": "pcander@sunprairieschools.org",
-      "role": "Head Coach",
-      "sport": "Girls Lacrosse-Girls",
-      "first": "Patrick",
-      "last": "Anderson"
     },
     {
       "school": "Sun Prairie East High School",
@@ -2534,7 +2542,7 @@
       "school": "Sun Prairie East High School",
       "email": "zjolsti@sunprairieschools.org",
       "role": "Head Coach",
-      "sport": "Boys & Girls Swimming Diving",
+      "sport": "Girls Swimming & Diving",
       "first": "Zach",
       "last": "Olstinske"
     },

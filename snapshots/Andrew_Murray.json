@@ -1,6 +1,6 @@
 {
   "rep": "Andrew Murray",
-  "updated": "2026-12-07T10:22:40.274760Z",
+  "updated": "2026-12-08T12:14:32.562045Z",
   "records": [
     {
       "school": "Auburn High School",
@@ -1972,14 +1972,6 @@
     },
     {
       "school": "Brown Deer High School",
-      "email": "mbikulicius@browndeerschools.com",
-      "role": "Head Coach",
-      "sport": "Girls Wrestling",
-      "first": "Michael",
-      "last": "Bikulicius"
-    },
-    {
-      "school": "Brown Deer High School",
       "email": "rgreen@browndeerschools.com",
       "role": "Head Coach",
       "sport": "Boys & Girls Track and Field",
@@ -2006,7 +1998,7 @@
       "school": "Brown Deer High School",
       "email": "shay@browndeerschools.com",
       "role": "Head Coach",
-      "sport": "Boys Wrestling",
+      "sport": "Boys & Girls Wrestling",
       "first": "Sedrick",
       "last": "Hay"
     },

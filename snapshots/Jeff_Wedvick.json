@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Wedvick",
-  "updated": "2026-12-07T10:29:49.663753Z",
+  "updated": "2026-12-08T12:21:38.766274Z",
   "records": [
     {
       "school": "Arrowhead High School",
@@ -1572,6 +1572,14 @@
     },
     {
       "school": "Grafton High School",
+      "email": "coachboklewski@gmail.com",
+      "role": "Head Coach",
+      "sport": "Girls Softball",
+      "first": "Jackie",
+      "last": "Boklewski"
+    },
+    {
+      "school": "Grafton High School",
       "email": "conrad@conradayala.com",
       "role": "Head Coach",
       "sport": "Girls Tennis",
@@ -1609,14 +1617,6 @@
       "sport": "Girls Golf",
       "first": "Helen",
       "last": "Kunick"
-    },
-    {
-      "school": "Grafton High School",
-      "email": "jackie.rief@gmail.com",
-      "role": "Head Coach",
-      "sport": "Girls Softball",
-      "first": "Jackie",
-      "last": "Boklewski"
     },
     {
       "school": "Grafton High School",
