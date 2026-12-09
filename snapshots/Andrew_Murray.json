@@ -1,6 +1,6 @@
 {
   "rep": "Andrew Murray",
-  "updated": "2026-12-08T12:14:32.562045Z",
+  "updated": "2026-12-09T13:24:03.375860Z",
   "records": [
     {
       "school": "Auburn High School",
@@ -9324,7 +9324,15 @@
     },
     {
       "school": "Palmyra-Eagle High School",
-      "email": "1bdwilde@gmail.com",
+      "email": "blean@peasd.org",
+      "role": "Head Coach",
+      "sport": "Girls Softball",
+      "first": "Bill",
+      "last": "Lean"
+    },
+    {
+      "school": "Palmyra-Eagle High School",
+      "email": "bwilde@peasd.org",
       "role": "Head Coach",
       "sport": "Boys Basketball",
       "first": "Brandon",
@@ -9332,19 +9340,11 @@
     },
     {
       "school": "Palmyra-Eagle High School",
-      "email": "bjczeshinski@gmail.com",
+      "email": "bwilde@peasd.org",
       "role": "Head Coach",
-      "sport": "Girls Basketball",
-      "first": "Brad",
-      "last": "Czeshinski"
-    },
-    {
-      "school": "Palmyra-Eagle High School",
-      "email": "blean@peasd.org",
-      "role": "Head Coach",
-      "sport": "Girls Softball",
-      "first": "Bill",
-      "last": "Lean"
+      "sport": "Boys Football 8-Player",
+      "first": "Brandon",
+      "last": "Wilde"
     },
     {
       "school": "Palmyra-Eagle High School",
@@ -9372,6 +9372,14 @@
     },
     {
       "school": "Palmyra-Eagle High School",
+      "email": "ekayzar@peasd.org",
+      "role": "Superintendent",
+      "sport": "",
+      "first": "Elizabeth",
+      "last": "Kayzar"
+    },
+    {
+      "school": "Palmyra-Eagle High School",
       "email": "hhyatt@peasd.org",
       "role": "Head Coach",
       "sport": "Boys & Girls Cross Country",
@@ -9385,6 +9393,14 @@
       "sport": "",
       "first": "Josh",
       "last": "Kerr"
+    },
+    {
+      "school": "Palmyra-Eagle High School",
+      "email": "jlutze@peasd.org",
+      "role": "Head Coach",
+      "sport": "Girls Basketball",
+      "first": "Joey",
+      "last": "Lutze"
     },
     {
       "school": "Palmyra-Eagle High School",
@@ -9425,14 +9441,6 @@
       "sport": "Boys Baseball",
       "first": "Tom",
       "last": "Davey"
-    },
-    {
-      "school": "Palmyra-Eagle High School",
-      "email": "tgray@peasd.org",
-      "role": "Superintendent",
-      "sport": "",
-      "first": "Todd",
-      "last": "Gray"
     },
     {
       "school": "Pearl City High School",
