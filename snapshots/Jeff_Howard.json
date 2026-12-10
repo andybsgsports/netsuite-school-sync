@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Howard",
-  "updated": "2026-12-09T13:25:04.641950Z",
+  "updated": "2026-12-10T15:52:04.226329Z",
   "records": [
     {
       "school": "Albany High School",
@@ -956,6 +956,14 @@
     },
     {
       "school": "Brodhead High School",
+      "email": "cyates@brodhead.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Boys Basketball",
+      "first": "Chad",
+      "last": "Yates"
+    },
+    {
+      "school": "Brodhead High School",
       "email": "dnovy@brodhead.k12.wi.us",
       "role": "Superintendent",
       "sport": "",
@@ -1073,14 +1081,6 @@
       "sport": "Boys Football",
       "first": "Timothy",
       "last": "Cerjak"
-    },
-    {
-      "school": "Brodhead High School",
-      "email": "tmeier@brodhead.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Boys Basketball",
-      "first": "Tommy",
-      "last": "Meier"
     },
     {
       "school": "Brodhead High School",
@@ -2732,7 +2732,7 @@
     },
     {
       "school": "New Glarus High School",
-      "email": "djschuett@gmail.com",
+      "email": "dj.schuett@ngsd.k12.wi.us",
       "role": "Head Coach",
       "sport": "Boys Football",
       "first": "Dj",
