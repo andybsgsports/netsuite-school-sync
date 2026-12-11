@@ -1,6 +1,6 @@
 {
   "rep": "Kyle Loughrin",
-  "updated": "2026-12-10T15:55:17.955324Z",
+  "updated": "2026-12-11T17:06:08.087029Z",
   "records": [
     {
       "school": "Algoma High School",
@@ -6185,6 +6185,14 @@
       "sport": "Boys Baseball",
       "first": "Zach",
       "last": "Sand"
+    },
+    {
+      "school": "N.E.W. Lutheran High School",
+      "email": "athletics@newlhs.com",
+      "role": "Athletic Director",
+      "sport": "",
+      "first": "Josh",
+      "last": "Sommermeyer"
     },
     {
       "school": "N.E.W. Lutheran High School",
