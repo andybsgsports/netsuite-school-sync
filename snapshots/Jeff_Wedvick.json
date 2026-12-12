@@ -1,6 +1,6 @@
 {
   "rep": "Jeff Wedvick",
-  "updated": "2026-12-11T17:09:13.212604Z",
+  "updated": "2026-12-12T16:07:58.576502Z",
   "records": [
     {
       "school": "Arrowhead High School",
@@ -289,6 +289,14 @@
       "sport": "Girls Swimming & Diving",
       "first": "Kristen",
       "last": "DeMaster"
+    },
+    {
+      "school": "Beaver Dam High School",
+      "email": "dewar1008@gmail.com",
+      "role": "Head Coach",
+      "sport": "Girls Soccer",
+      "first": "Donald",
+      "last": "Dewar"
     },
     {
       "school": "Beaver Dam High School",
