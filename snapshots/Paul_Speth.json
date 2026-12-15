@@ -1,6 +1,6 @@
 {
   "rep": "Paul Speth",
-  "updated": "2026-12-14T16:16:05.575664Z",
+  "updated": "2026-12-15T20:54:47.300766Z",
   "records": [
     {
       "school": "Adams Friendship High School",
@@ -2353,6 +2353,14 @@
       "sport": "Girls Wrestling",
       "first": "Carolina",
       "last": "Diaz"
+    },
+    {
+      "school": "Sun Prairie East High School",
+      "email": "cndrost@sunprairieschools.org",
+      "role": "Head Coach",
+      "sport": "Boys Swimming & Diving",
+      "first": "Carter",
+      "last": "Drost"
     },
     {
       "school": "Sun Prairie East High School",
