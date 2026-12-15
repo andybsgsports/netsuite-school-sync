@@ -1,56 +1,11 @@
 [
   {
-    "team_id": "142770",
-    "school": "Pulaski High School",
-    "sport": "Boys Soccer",
-    "contest_id": "414812",
-    "date": "2026-11-05",
-    "opponent": "Wauwatosa East",
-    "is_home": false
-  },
-  {
     "team_id": "141987",
     "school": "Algoma High School",
     "sport": "Girls Basketball",
     "contest_id": "414628",
     "date": "2026-11-20",
     "opponent": "Freedom",
-    "is_home": true
-  },
-  {
-    "team_id": "155515",
-    "school": "Appleton North High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419990",
-    "date": "2026-11-20",
-    "opponent": "Shawano/Bonduel",
-    "is_home": false
-  },
-  {
-    "team_id": "141742",
-    "school": "Appleton North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421510",
-    "date": "2026-11-17",
-    "opponent": "West De Pere",
-    "is_home": false
-  },
-  {
-    "team_id": "141742",
-    "school": "Appleton North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421596",
-    "date": "2026-11-20",
-    "opponent": "Seymour",
-    "is_home": true
-  },
-  {
-    "team_id": "141897",
-    "school": "Arcadia High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421511",
-    "date": "2026-11-17",
-    "opponent": "Cochrane-Fountain City",
     "is_home": true
   },
   {
@@ -72,15 +27,6 @@
     "is_home": false
   },
   {
-    "team_id": "141818",
-    "school": "DeForest High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419274",
-    "date": "2026-11-21",
-    "opponent": "Westosha Central",
-    "is_home": false
-  },
-  {
     "team_id": "141924",
     "school": "Freedom High School",
     "sport": "Girls Basketball",
@@ -93,28 +39,10 @@
     "team_id": "142115",
     "school": "Hillsboro High School",
     "sport": "Girls Basketball",
-    "contest_id": "421514",
-    "date": "2026-11-17",
-    "opponent": "Weston/Ithaca",
-    "is_home": true
-  },
-  {
-    "team_id": "142115",
-    "school": "Hillsboro High School",
-    "sport": "Girls Basketball",
     "contest_id": "421547",
     "date": "2026-11-19",
     "opponent": "Kickapoo",
     "is_home": true
-  },
-  {
-    "team_id": "141826",
-    "school": "Holmen High School",
-    "sport": "Girls Basketball",
-    "contest_id": "417207",
-    "date": "2026-11-20",
-    "opponent": "Eau Claire Memorial",
-    "is_home": false
   },
   {
     "team_id": "141766",
@@ -124,15 +52,6 @@
     "date": "2026-11-19",
     "opponent": "Madison East",
     "is_home": true
-  },
-  {
-    "team_id": "142119",
-    "school": "Juda High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421594",
-    "date": "2026-11-20",
-    "opponent": "The Lincoln Academy",
-    "is_home": false
   },
   {
     "team_id": "142120",
@@ -151,15 +70,6 @@
     "date": "2026-11-17",
     "opponent": "Brookwood",
     "is_home": true
-  },
-  {
-    "team_id": "142122",
-    "school": "Lena High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421515",
-    "date": "2026-11-17",
-    "opponent": "Crandon",
-    "is_home": false
   },
   {
     "team_id": "141773",
@@ -207,33 +117,6 @@
     "is_home": false
   },
   {
-    "team_id": "141957",
-    "school": "Racine St. Catherine's High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415363",
-    "date": "2026-11-20",
-    "opponent": "Fuller Collegiate Academy",
-    "is_home": true
-  },
-  {
-    "team_id": "141870",
-    "school": "Seymour High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421596",
-    "date": "2026-11-20",
-    "opponent": "Appleton North",
-    "is_home": false
-  },
-  {
-    "team_id": "155562",
-    "school": "Shawano High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419990",
-    "date": "2026-11-20",
-    "opponent": "Appleton North Co-op",
-    "is_home": true
-  },
-  {
     "team_id": "141875",
     "school": "Sparta High School",
     "sport": "Girls Basketball",
@@ -270,66 +153,12 @@
     "is_home": false
   },
   {
-    "team_id": "141882",
-    "school": "Wausau East High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419462",
-    "date": "2026-11-19",
-    "opponent": "Eau Claire North",
-    "is_home": false
-  },
-  {
-    "team_id": "141887",
-    "school": "West De Pere High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421510",
-    "date": "2026-11-17",
-    "opponent": "Appleton North",
-    "is_home": true
-  },
-  {
-    "team_id": "139797",
-    "school": "Weston High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421514",
-    "date": "2026-11-17",
-    "opponent": "Hillsboro",
-    "is_home": false
-  },
-  {
-    "team_id": "141888",
-    "school": "Westosha Central High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419274",
-    "date": "2026-11-21",
-    "opponent": "DeForest",
-    "is_home": true
-  },
-  {
     "team_id": "141982",
     "school": "Winneconne High School",
     "sport": "Girls Basketball",
     "contest_id": "419803",
     "date": "2026-11-21",
     "opponent": "Menominee Nation",
-    "is_home": true
-  },
-  {
-    "team_id": "140110",
-    "school": "Xavier High School",
-    "sport": "Girls Hockey",
-    "contest_id": "424525",
-    "date": "2026-11-20",
-    "opponent": "Rochester Century High School",
-    "is_home": true
-  },
-  {
-    "team_id": "140110",
-    "school": "Xavier High School",
-    "sport": "Girls Hockey",
-    "contest_id": "424527",
-    "date": "2026-11-21",
-    "opponent": "Rochester Mayo High School",
     "is_home": true
   },
   {
@@ -340,24 +169,6 @@
     "date": "2026-11-23",
     "opponent": "Montello",
     "is_home": true
-  },
-  {
-    "team_id": "155515",
-    "school": "Appleton North High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419995",
-    "date": "2026-11-28",
-    "opponent": "Baraboo",
-    "is_home": false
-  },
-  {
-    "team_id": "155515",
-    "school": "Appleton North High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424128",
-    "date": "2026-11-28",
-    "opponent": "Baraboo/Portage",
-    "is_home": false
   },
   {
     "team_id": "142080",
@@ -387,30 +198,12 @@
     "is_home": true
   },
   {
-    "team_id": "155519",
-    "school": "Baraboo High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424128",
-    "date": "2026-11-28",
-    "opponent": "Appleton North Co-op",
-    "is_home": true
-  },
-  {
     "team_id": "141746",
     "school": "Bay Port High School",
     "sport": "Girls Basketball",
     "contest_id": "421690",
     "date": "2026-11-27",
     "opponent": "Kettle Moraine",
-    "is_home": false
-  },
-  {
-    "team_id": "141746",
-    "school": "Bay Port High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420353",
-    "date": "2026-11-28",
-    "opponent": "Wisconsin Lutheran",
     "is_home": false
   },
   {
@@ -438,15 +231,6 @@
     "contest_id": "421698",
     "date": "2026-11-27",
     "opponent": "Dominican",
-    "is_home": false
-  },
-  {
-    "team_id": "141747",
-    "school": "Beloit Memorial High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421710",
-    "date": "2026-11-28",
-    "opponent": "Milwaukee Academy of Science",
     "is_home": false
   },
   {
@@ -495,15 +279,6 @@
     "is_home": true
   },
   {
-    "team_id": "141748",
-    "school": "Brookfield Central High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421703",
-    "date": "2026-11-28",
-    "opponent": "Lakeside Lutheran",
-    "is_home": true
-  },
-  {
     "team_id": "155523",
     "school": "Brookfield East High School",
     "sport": "Boys Hockey",
@@ -513,15 +288,6 @@
     "is_home": true
   },
   {
-    "team_id": "141907",
-    "school": "Campbellsport High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421649",
-    "date": "2026-11-24",
-    "opponent": "West Bend West",
-    "is_home": false
-  },
-  {
     "team_id": "142094",
     "school": "Central WI Christian High School",
     "sport": "Girls Basketball",
@@ -529,24 +295,6 @@
     "date": "2026-11-24",
     "opponent": "Horicon",
     "is_home": true
-  },
-  {
-    "team_id": "141462",
-    "school": "Clinton High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421286",
-    "date": "2026-11-28",
-    "opponent": "Marshall",
-    "is_home": false
-  },
-  {
-    "team_id": "141911",
-    "school": "Clinton High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421242",
-    "date": "2026-11-28",
-    "opponent": "Marshall",
-    "is_home": false
   },
   {
     "team_id": "155527",
@@ -564,15 +312,6 @@
     "contest_id": "401602",
     "date": "2026-11-27",
     "opponent": "New Glarus",
-    "is_home": false
-  },
-  {
-    "team_id": "140054",
-    "school": "Fond Du Lac High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419529",
-    "date": "2026-11-24",
-    "opponent": "Neenah Co-op",
     "is_home": false
   },
   {
@@ -618,24 +357,6 @@
     "contest_id": "421676",
     "date": "2026-11-24",
     "opponent": "Oconomowoc",
-    "is_home": false
-  },
-  {
-    "team_id": "142119",
-    "school": "Juda High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419298",
-    "date": "2026-11-23",
-    "opponent": "Parkview",
-    "is_home": true
-  },
-  {
-    "team_id": "141829",
-    "school": "Kaukauna High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419476",
-    "date": "2026-11-24",
-    "opponent": "Wausau East",
     "is_home": false
   },
   {
@@ -756,15 +477,6 @@
     "is_home": true
   },
   {
-    "team_id": "141931",
-    "school": "Lakeside Lutheran High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421703",
-    "date": "2026-11-28",
-    "opponent": "Brookfield Central",
-    "is_home": false
-  },
-  {
     "team_id": "141485",
     "school": "Lomira High School",
     "sport": "Boys Basketball",
@@ -828,66 +540,12 @@
     "is_home": true
   },
   {
-    "team_id": "141835",
-    "school": "Marinette High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421613",
-    "date": "2026-11-23",
-    "opponent": "New London",
-    "is_home": true
-  },
-  {
-    "team_id": "141486",
-    "school": "Marshall High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421286",
-    "date": "2026-11-28",
-    "opponent": "Clinton",
-    "is_home": true
-  },
-  {
-    "team_id": "141935",
-    "school": "Marshall High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421242",
-    "date": "2026-11-28",
-    "opponent": "Clinton",
-    "is_home": true
-  },
-  {
-    "team_id": "141591",
-    "school": "Menominee Indian High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420844",
-    "date": "2026-11-24",
-    "opponent": "Oconto Falls",
-    "is_home": true
-  },
-  {
     "team_id": "141330",
     "school": "Menomonee Falls High School",
     "sport": "Boys Basketball",
     "contest_id": "417307",
     "date": "2026-11-28",
     "opponent": "Dominican",
-    "is_home": false
-  },
-  {
-    "team_id": "141840",
-    "school": "Merrill High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419470",
-    "date": "2026-11-23",
-    "opponent": "Wausau East",
-    "is_home": false
-  },
-  {
-    "team_id": "155552",
-    "school": "Monroe High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420549",
-    "date": "2026-11-24",
-    "opponent": "Stoughton Co-op",
     "is_home": false
   },
   {
@@ -907,24 +565,6 @@
     "date": "2026-11-23",
     "opponent": "Almond-Bancroft",
     "is_home": false
-  },
-  {
-    "team_id": "142044",
-    "school": "Necedah High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415368",
-    "date": "2026-11-23",
-    "opponent": "Port Edwards",
-    "is_home": true
-  },
-  {
-    "team_id": "155554",
-    "school": "Neenah High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419529",
-    "date": "2026-11-24",
-    "opponent": "Fond du Lac Co-op",
-    "is_home": true
   },
   {
     "team_id": "141788",
@@ -954,15 +594,6 @@
     "is_home": true
   },
   {
-    "team_id": "141852",
-    "school": "New London High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421613",
-    "date": "2026-11-23",
-    "opponent": "Marinette",
-    "is_home": false
-  },
-  {
     "team_id": "144113",
     "school": "Notre Dame Academy High School",
     "sport": "Boys Hockey",
@@ -972,39 +603,12 @@
     "is_home": false
   },
   {
-    "team_id": "142139",
-    "school": "Oakfield High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421639",
-    "date": "2026-11-24",
-    "opponent": "Stockbridge",
-    "is_home": true
-  },
-  {
     "team_id": "141790",
     "school": "Oconomowoc High School",
     "sport": "Girls Basketball",
     "contest_id": "421676",
     "date": "2026-11-24",
     "opponent": "Janesville Craig",
-    "is_home": true
-  },
-  {
-    "team_id": "141497",
-    "school": "Oconto Falls High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420844",
-    "date": "2026-11-24",
-    "opponent": "Menominee Nation",
-    "is_home": false
-  },
-  {
-    "team_id": "141949",
-    "school": "Oostburg High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421352",
-    "date": "2026-11-28",
-    "opponent": "Eau Claire Memorial",
     "is_home": true
   },
   {
@@ -1026,15 +630,6 @@
     "is_home": false
   },
   {
-    "team_id": "142051",
-    "school": "Parkview High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419298",
-    "date": "2026-11-23",
-    "opponent": "Juda",
-    "is_home": false
-  },
-  {
     "team_id": "141412",
     "school": "Plymouth High School",
     "sport": "Boys Basketball",
@@ -1042,24 +637,6 @@
     "date": "2026-11-24",
     "opponent": "Sheboygan North",
     "is_home": true
-  },
-  {
-    "team_id": "142143",
-    "school": "Port Edwards High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415368",
-    "date": "2026-11-23",
-    "opponent": "Necedah",
-    "is_home": false
-  },
-  {
-    "team_id": "155560",
-    "school": "Reedsburg High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424112",
-    "date": "2026-11-27",
-    "opponent": "Tomah/Sparta",
-    "is_home": false
   },
   {
     "team_id": "141516",
@@ -1107,24 +684,6 @@
     "is_home": false
   },
   {
-    "team_id": "142161",
-    "school": "Stockbridge High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421639",
-    "date": "2026-11-24",
-    "opponent": "Oakfield",
-    "is_home": false
-  },
-  {
-    "team_id": "155568",
-    "school": "Stoughton High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420549",
-    "date": "2026-11-24",
-    "opponent": "Monroe Co-op",
-    "is_home": true
-  },
-  {
     "team_id": "155570",
     "school": "Sun Prairie East High School",
     "sport": "Boys Hockey",
@@ -1143,24 +702,6 @@
     "is_home": false
   },
   {
-    "team_id": "141429",
-    "school": "Tomah High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422790",
-    "date": "2026-11-28",
-    "opponent": "Eau Claire North",
-    "is_home": true
-  },
-  {
-    "team_id": "155572",
-    "school": "Tomah High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424112",
-    "date": "2026-11-27",
-    "opponent": "Reedsburg Co-op",
-    "is_home": true
-  },
-  {
     "team_id": "144123",
     "school": "Waupaca High School",
     "sport": "Boys Hockey",
@@ -1170,57 +711,12 @@
     "is_home": false
   },
   {
-    "team_id": "141882",
-    "school": "Wausau East High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419470",
-    "date": "2026-11-23",
-    "opponent": "Merrill",
-    "is_home": true
-  },
-  {
-    "team_id": "141882",
-    "school": "Wausau East High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419476",
-    "date": "2026-11-24",
-    "opponent": "Kaukauna",
-    "is_home": true
-  },
-  {
     "team_id": "141529",
     "school": "Wautoma High School",
     "sport": "Boys Basketball",
     "contest_id": "422774",
     "date": "2026-11-25",
     "opponent": "Montello",
-    "is_home": true
-  },
-  {
-    "team_id": "141886",
-    "school": "West Bend West High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421649",
-    "date": "2026-11-24",
-    "opponent": "Campbellsport",
-    "is_home": true
-  },
-  {
-    "team_id": "141888",
-    "school": "Westosha Central High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419313",
-    "date": "2026-11-27",
-    "opponent": "Whitefish Bay",
-    "is_home": true
-  },
-  {
-    "team_id": "141442",
-    "school": "Whitnall High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417306",
-    "date": "2026-11-28",
-    "opponent": "Racine Park",
     "is_home": true
   },
   {
@@ -1242,48 +738,12 @@
     "is_home": false
   },
   {
-    "team_id": "141985",
-    "school": "Xavier High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421689",
-    "date": "2026-11-27",
-    "opponent": "Franklin",
-    "is_home": false
-  },
-  {
-    "team_id": "141985",
-    "school": "Xavier High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421702",
-    "date": "2026-11-28",
-    "opponent": "Dominican",
-    "is_home": true
-  },
-  {
-    "team_id": "140110",
-    "school": "Xavier High School",
-    "sport": "Girls Hockey",
-    "contest_id": "424529",
-    "date": "2026-11-28",
-    "opponent": "Wisconsin Valley Union",
-    "is_home": false
-  },
-  {
     "team_id": "155280",
     "school": "Abundant Life Christian High School",
     "sport": "Girls Basketball",
     "contest_id": "419316",
     "date": "2026-12-01",
     "opponent": "Parkview",
-    "is_home": true
-  },
-  {
-    "team_id": "155280",
-    "school": "Abundant Life Christian High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420945",
-    "date": "2026-12-03",
-    "opponent": "Whitewater",
     "is_home": true
   },
   {
@@ -1305,48 +765,12 @@
     "is_home": true
   },
   {
-    "team_id": "139779",
-    "school": "Albany High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420740",
-    "date": "2026-12-01",
-    "opponent": "Black Hawk",
-    "is_home": true
-  },
-  {
     "team_id": "141632",
     "school": "Almond-Bancroft High School",
     "sport": "Boys Basketball",
     "contest_id": "422868",
     "date": "2026-12-01",
     "opponent": "Bowler",
-    "is_home": false
-  },
-  {
-    "team_id": "142077",
-    "school": "Almond-Bancroft High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415440",
-    "date": "2026-12-01",
-    "opponent": "Pittsville",
-    "is_home": true
-  },
-  {
-    "team_id": "141448",
-    "school": "Amherst High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417338",
-    "date": "2026-12-03",
-    "opponent": "Iola-Scandinavia",
-    "is_home": true
-  },
-  {
-    "team_id": "141896",
-    "school": "Amherst High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415547",
-    "date": "2026-12-04",
-    "opponent": "Iola-Scandinavia",
     "is_home": false
   },
   {
@@ -1386,33 +810,6 @@
     "is_home": true
   },
   {
-    "team_id": "141293",
-    "school": "Appleton North High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422850",
-    "date": "2026-12-01",
-    "opponent": "Seymour",
-    "is_home": false
-  },
-  {
-    "team_id": "141293",
-    "school": "Appleton North High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422905",
-    "date": "2026-12-03",
-    "opponent": "West De Pere",
-    "is_home": true
-  },
-  {
-    "team_id": "155515",
-    "school": "Appleton North High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419990",
-    "date": "2026-12-03",
-    "opponent": "Shawano/Bonduel",
-    "is_home": false
-  },
-  {
     "team_id": "155515",
     "school": "Appleton North High School",
     "sport": "Boys Hockey",
@@ -1420,87 +817,6 @@
     "date": "2026-12-05",
     "opponent": "Kimberly Co-op",
     "is_home": true
-  },
-  {
-    "team_id": "141742",
-    "school": "Appleton North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415466",
-    "date": "2026-12-01",
-    "opponent": "Neenah",
-    "is_home": false
-  },
-  {
-    "team_id": "141742",
-    "school": "Appleton North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "414541",
-    "date": "2026-12-03",
-    "opponent": "Sheboygan North",
-    "is_home": false
-  },
-  {
-    "team_id": "141742",
-    "school": "Appleton North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421790",
-    "date": "2026-12-04",
-    "opponent": "Appleton West",
-    "is_home": true
-  },
-  {
-    "team_id": "141743",
-    "school": "Appleton West High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421790",
-    "date": "2026-12-04",
-    "opponent": "Appleton North",
-    "is_home": false
-  },
-  {
-    "team_id": "141449",
-    "school": "Arcadia High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422937",
-    "date": "2026-12-05",
-    "opponent": "Saint Croix Central",
-    "is_home": true
-  },
-  {
-    "team_id": "141897",
-    "school": "Arcadia High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421729",
-    "date": "2026-12-01",
-    "opponent": "La Crosse Logan",
-    "is_home": true
-  },
-  {
-    "team_id": "139783",
-    "school": "Argyle High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421796",
-    "date": "2026-12-05",
-    "opponent": "Platteville",
-    "is_home": true
-  },
-  {
-    "team_id": "142081",
-    "school": "Barneveld High School",
-    "sport": "Girls Basketball",
-    "contest_id": "425111",
-    "date": "2026-12-01",
-    "opponent": "Belleville",
-    "is_home": true
-  },
-  {
-    "team_id": "142081",
-    "school": "Barneveld High School",
-    "sport": "Girls Basketball",
-    "contest_id": "400890",
-    "date": "2026-12-04",
-    "opponent": "Shullsburg",
-    "is_home": false
   },
   {
     "team_id": "141297",
@@ -1512,42 +828,6 @@
     "is_home": false
   },
   {
-    "team_id": "141746",
-    "school": "Bay Port High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415513",
-    "date": "2026-12-04",
-    "opponent": "Sheboygan North",
-    "is_home": false
-  },
-  {
-    "team_id": "155585",
-    "school": "Beaver Dam High School",
-    "sport": "Girls Hockey",
-    "contest_id": "424334",
-    "date": "2026-12-05",
-    "opponent": "Eau Claire North Co-op",
-    "is_home": false
-  },
-  {
-    "team_id": "155585",
-    "school": "Beaver Dam High School",
-    "sport": "Girls Hockey",
-    "contest_id": "419460",
-    "date": "2026-12-05",
-    "opponent": "ECA Stars",
-    "is_home": false
-  },
-  {
-    "team_id": "141991",
-    "school": "Belleville High School",
-    "sport": "Girls Basketball",
-    "contest_id": "425111",
-    "date": "2026-12-01",
-    "opponent": "Barneveld",
-    "is_home": false
-  },
-  {
     "team_id": "139884",
     "school": "Belmont High School",
     "sport": "Boys Wrestling",
@@ -1555,24 +835,6 @@
     "date": "2026-12-04",
     "opponent": "Rockford East",
     "is_home": false
-  },
-  {
-    "team_id": "142083",
-    "school": "Belmont High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424392",
-    "date": "2026-12-01",
-    "opponent": "Benton",
-    "is_home": true
-  },
-  {
-    "team_id": "142083",
-    "school": "Belmont High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424393",
-    "date": "2026-12-04",
-    "opponent": "Juda",
-    "is_home": true
   },
   {
     "team_id": "139970",
@@ -1629,57 +891,12 @@
     "is_home": true
   },
   {
-    "team_id": "142084",
-    "school": "Benton High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424392",
-    "date": "2026-12-01",
-    "opponent": "Belmont",
-    "is_home": false
-  },
-  {
-    "team_id": "141453",
-    "school": "Big Foot High School",
-    "sport": "Boys Basketball",
-    "contest_id": "409587",
-    "date": "2026-12-04",
-    "opponent": "Clinton",
-    "is_home": false
-  },
-  {
-    "team_id": "142086",
-    "school": "Black Hawk High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420740",
-    "date": "2026-12-01",
-    "opponent": "Albany/Monticello",
-    "is_home": false
-  },
-  {
-    "team_id": "141457",
-    "school": "Brodhead High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420524",
-    "date": "2026-11-30",
-    "opponent": "Parkview",
-    "is_home": true
-  },
-  {
     "team_id": "141458",
     "school": "Brookfield Academy High School",
     "sport": "Boys Basketball",
     "contest_id": "420609",
     "date": "2026-12-01",
     "opponent": "Waukesha West",
-    "is_home": true
-  },
-  {
-    "team_id": "141458",
-    "school": "Brookfield Academy High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420616",
-    "date": "2026-12-03",
-    "opponent": "Kenosha Christian Life",
     "is_home": true
   },
   {
@@ -1722,36 +939,9 @@
     "team_id": "141366",
     "school": "Burlington High School",
     "sport": "Boys Basketball",
-    "contest_id": "417328",
-    "date": "2026-12-01",
-    "opponent": "Racine Case",
-    "is_home": true
-  },
-  {
-    "team_id": "141366",
-    "school": "Burlington High School",
-    "sport": "Boys Basketball",
     "contest_id": "417420",
     "date": "2026-12-05",
     "opponent": "Waukesha West",
-    "is_home": true
-  },
-  {
-    "team_id": "141647",
-    "school": "Cambria Friesland High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425215",
-    "date": "2026-12-04",
-    "opponent": "Fall River",
-    "is_home": true
-  },
-  {
-    "team_id": "142091",
-    "school": "Cambria Friesland High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424595",
-    "date": "2026-12-03",
-    "opponent": "Markesan",
     "is_home": true
   },
   {
@@ -1773,15 +963,6 @@
     "is_home": true
   },
   {
-    "team_id": "141459",
-    "school": "Campbellsport High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417325",
-    "date": "2026-12-01",
-    "opponent": "Laconia",
-    "is_home": false
-  },
-  {
     "team_id": "144816",
     "school": "Campbellsport High School",
     "sport": "Boys Wrestling",
@@ -1798,24 +979,6 @@
     "date": "2026-12-03",
     "opponent": "Laconia",
     "is_home": false
-  },
-  {
-    "team_id": "142094",
-    "school": "Central WI Christian High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421236",
-    "date": "2026-12-03",
-    "opponent": "Princeton/Green Lake",
-    "is_home": false
-  },
-  {
-    "team_id": "141462",
-    "school": "Clinton High School",
-    "sport": "Boys Basketball",
-    "contest_id": "409587",
-    "date": "2026-12-04",
-    "opponent": "Big Foot",
-    "is_home": true
   },
   {
     "team_id": "141370",
@@ -1854,39 +1017,12 @@
     "is_home": false
   },
   {
-    "team_id": "141915",
-    "school": "Dodgeville High School",
-    "sport": "Girls Basketball",
-    "contest_id": "425306",
-    "date": "2026-12-04",
-    "opponent": "Richland Center",
-    "is_home": false
-  },
-  {
-    "team_id": "141565",
-    "school": "Durand-Arkansaw High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422884",
-    "date": "2026-12-03",
-    "opponent": "Fall Creek",
-    "is_home": true
-  },
-  {
     "team_id": "141661",
     "school": "Fall River High School",
     "sport": "Boys Basketball",
     "contest_id": "401148",
     "date": "2026-11-30",
     "opponent": "Horicon",
-    "is_home": false
-  },
-  {
-    "team_id": "141661",
-    "school": "Fall River High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425215",
-    "date": "2026-12-04",
-    "opponent": "Cambria-Friesland",
     "is_home": false
   },
   {
@@ -1899,93 +1035,12 @@
     "is_home": false
   },
   {
-    "team_id": "141821",
-    "school": "Fort Atkinson High School",
-    "sport": "Girls Basketball",
-    "contest_id": "407519",
-    "date": "2026-12-04",
-    "opponent": "Edgewood",
-    "is_home": false
-  },
-  {
-    "team_id": "141474",
-    "school": "Fox Valley Lutheran High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421308",
-    "date": "2026-12-03",
-    "opponent": "Wrightstown",
-    "is_home": false
-  },
-  {
-    "team_id": "141475",
-    "school": "Freedom High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417425",
-    "date": "2026-12-05",
-    "opponent": "Wisconsin Lutheran",
-    "is_home": false
-  },
-  {
-    "team_id": "141924",
-    "school": "Freedom High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415545",
-    "date": "2026-12-04",
-    "opponent": "Wrightstown",
-    "is_home": false
-  },
-  {
-    "team_id": "141308",
-    "school": "Germantown High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422932",
-    "date": "2026-12-05",
-    "opponent": "Kewaskum",
-    "is_home": true
-  },
-  {
-    "team_id": "141825",
-    "school": "Greendale High School",
-    "sport": "Girls Basketball",
-    "contest_id": "405398",
-    "date": "2026-12-04",
-    "opponent": "Pewaukee",
-    "is_home": false
-  },
-  {
-    "team_id": "141761",
-    "school": "Greenfield High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421002",
-    "date": "2026-12-01",
-    "opponent": "South Milwaukee",
-    "is_home": false
-  },
-  {
-    "team_id": "141312",
-    "school": "Hamilton High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417418",
-    "date": "2026-12-05",
-    "opponent": "Whitnall",
-    "is_home": false
-  },
-  {
     "team_id": "141762",
     "school": "Hamilton High School",
     "sport": "Girls Basketball",
     "contest_id": "415534",
     "date": "2026-12-04",
     "opponent": "Wauwatosa East",
-    "is_home": false
-  },
-  {
-    "team_id": "141669",
-    "school": "Hillsboro High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422893",
-    "date": "2026-12-03",
-    "opponent": "Viroqua/Youth Initiative",
     "is_home": false
   },
   {
@@ -2043,33 +1098,6 @@
     "is_home": false
   },
   {
-    "team_id": "142022",
-    "school": "Howards Grove High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421303",
-    "date": "2026-12-01",
-    "opponent": "Wrightstown",
-    "is_home": true
-  },
-  {
-    "team_id": "141575",
-    "school": "Iola-Scandinavia High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417338",
-    "date": "2026-12-03",
-    "opponent": "Amherst",
-    "is_home": false
-  },
-  {
-    "team_id": "142023",
-    "school": "Iola-Scandinavia High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415547",
-    "date": "2026-12-04",
-    "opponent": "Amherst",
-    "is_home": true
-  },
-  {
     "team_id": "155480",
     "school": "Iowa Grant High School",
     "sport": "Girls Wrestling",
@@ -2115,39 +1143,12 @@
     "is_home": true
   },
   {
-    "team_id": "141673",
-    "school": "Johnson Creek High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425033",
-    "date": "2026-12-04",
-    "opponent": "Madison Country Day",
-    "is_home": false
-  },
-  {
-    "team_id": "142119",
-    "school": "Juda High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424393",
-    "date": "2026-12-04",
-    "opponent": "Belmont",
-    "is_home": false
-  },
-  {
     "team_id": "142026",
     "school": "Kenosha St. Joseph Catholic High School",
     "sport": "Girls Basketball",
     "contest_id": "425063",
     "date": "2026-12-01",
     "opponent": "Living Word Lutheran",
-    "is_home": false
-  },
-  {
-    "team_id": "141381",
-    "school": "Kewaskum High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422932",
-    "date": "2026-12-05",
-    "opponent": "Germantown",
     "is_home": false
   },
   {
@@ -2158,15 +1159,6 @@
     "date": "2026-12-04",
     "opponent": "Wauzeka-Steuben",
     "is_home": true
-  },
-  {
-    "team_id": "141480",
-    "school": "Kiel High School",
-    "sport": "Boys Basketball",
-    "contest_id": "414589",
-    "date": "2026-12-03",
-    "opponent": "Valders",
-    "is_home": false
   },
   {
     "team_id": "155537",
@@ -2190,37 +1182,10 @@
     "team_id": "141580",
     "school": "Laconia High School",
     "sport": "Boys Basketball",
-    "contest_id": "417325",
-    "date": "2026-12-01",
-    "opponent": "Campbellsport",
-    "is_home": true
-  },
-  {
-    "team_id": "141580",
-    "school": "Laconia High School",
-    "sport": "Boys Basketball",
     "contest_id": "417341",
     "date": "2026-12-03",
     "opponent": "Central WI Christian",
     "is_home": true
-  },
-  {
-    "team_id": "141832",
-    "school": "Lacrosse Logan High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421729",
-    "date": "2026-12-01",
-    "opponent": "Arcadia",
-    "is_home": false
-  },
-  {
-    "team_id": "141832",
-    "school": "Lacrosse Logan High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421257",
-    "date": "2026-12-03",
-    "opponent": "Gale-Ettrick-Trempealeau",
-    "is_home": false
   },
   {
     "team_id": "144833",
@@ -2247,60 +1212,6 @@
     "contest_id": "419965",
     "date": "2026-12-01",
     "opponent": "East Dubuque",
-    "is_home": true
-  },
-  {
-    "team_id": "142031",
-    "school": "Lancaster High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415134",
-    "date": "2026-12-04",
-    "opponent": "Prairie du Chien",
-    "is_home": false
-  },
-  {
-    "team_id": "141678",
-    "school": "Lena High School",
-    "sport": "Boys Basketball",
-    "contest_id": "419389",
-    "date": "2026-12-01",
-    "opponent": "Gresham",
-    "is_home": false
-  },
-  {
-    "team_id": "141678",
-    "school": "Lena High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417337",
-    "date": "2026-12-03",
-    "opponent": "Saint Thomas Aquinas",
-    "is_home": true
-  },
-  {
-    "team_id": "142122",
-    "school": "Lena High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419264",
-    "date": "2026-12-01",
-    "opponent": "Valley Christian (Oshkosh)",
-    "is_home": false
-  },
-  {
-    "team_id": "141483",
-    "school": "Little Chute High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417390",
-    "date": "2026-12-04",
-    "opponent": "Luxemburg-Casco",
-    "is_home": false
-  },
-  {
-    "team_id": "141932",
-    "school": "Little Chute High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415432",
-    "date": "2026-12-01",
-    "opponent": "Luxemburg-Casco",
     "is_home": true
   },
   {
@@ -2331,42 +1242,6 @@
     "is_home": true
   },
   {
-    "team_id": "141934",
-    "school": "Lomira High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415530",
-    "date": "2026-12-04",
-    "opponent": "North Fond du Lac",
-    "is_home": false
-  },
-  {
-    "team_id": "141683",
-    "school": "Madison Country Day High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425033",
-    "date": "2026-12-04",
-    "opponent": "Johnson Creek",
-    "is_home": true
-  },
-  {
-    "team_id": "144101",
-    "school": "Madison Edgewood High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420551",
-    "date": "2026-12-01",
-    "opponent": "Monroe Co-op",
-    "is_home": true
-  },
-  {
-    "team_id": "141919",
-    "school": "Madison Edgewood High School",
-    "sport": "Girls Basketball",
-    "contest_id": "407519",
-    "date": "2026-12-04",
-    "opponent": "Fort Atkinson",
-    "is_home": true
-  },
-  {
     "team_id": "141774",
     "school": "Madison Lafollette High School",
     "sport": "Girls Basketball",
@@ -2394,84 +1269,12 @@
     "is_home": false
   },
   {
-    "team_id": "155541",
-    "school": "Manitowoc Lincoln High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424146",
-    "date": "2026-12-05",
-    "opponent": "Waupaca",
-    "is_home": true
-  },
-  {
-    "team_id": "141587",
-    "school": "Manitowoc Lutheran High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417383",
-    "date": "2026-12-04",
-    "opponent": "Saint Mary Catholic",
-    "is_home": true
-  },
-  {
-    "team_id": "142035",
-    "school": "Manitowoc Lutheran High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415481",
-    "date": "2026-12-03",
-    "opponent": "Saint Mary Catholic",
-    "is_home": true
-  },
-  {
-    "team_id": "141835",
-    "school": "Marinette High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415543",
-    "date": "2026-12-04",
-    "opponent": "Oconto Falls",
-    "is_home": true
-  },
-  {
-    "team_id": "141589",
-    "school": "Markesan High School",
-    "sport": "Boys Basketball",
-    "contest_id": "424606",
-    "date": "2026-12-01",
-    "opponent": "Oakfield",
-    "is_home": false
-  },
-  {
-    "team_id": "141589",
-    "school": "Markesan High School",
-    "sport": "Boys Basketball",
-    "contest_id": "424607",
-    "date": "2026-12-04",
-    "opponent": "Rio",
-    "is_home": false
-  },
-  {
-    "team_id": "142037",
-    "school": "Markesan High School",
-    "sport": "Girls Basketball",
-    "contest_id": "424595",
-    "date": "2026-12-03",
-    "opponent": "Cambria-Friesland",
-    "is_home": false
-  },
-  {
     "team_id": "141935",
     "school": "Marshall High School",
     "sport": "Girls Basketball",
     "contest_id": "420947",
     "date": "2026-12-05",
     "opponent": "Whitewater",
-    "is_home": false
-  },
-  {
-    "team_id": "141937",
-    "school": "Mauston High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421740",
-    "date": "2026-12-01",
-    "opponent": "Onalaska",
     "is_home": false
   },
   {
@@ -2482,15 +1285,6 @@
     "date": "2026-12-04",
     "opponent": "St. Mary's Springs",
     "is_home": true
-  },
-  {
-    "team_id": "141836",
-    "school": "McFarland High School",
-    "sport": "Girls Basketball",
-    "contest_id": "401753",
-    "date": "2026-12-03",
-    "opponent": "Reedsburg",
-    "is_home": false
   },
   {
     "team_id": "141330",
@@ -2514,15 +1308,6 @@
     "team_id": "155144",
     "school": "Merrill High School",
     "sport": "Boys Hockey",
-    "contest_id": "419531",
-    "date": "2026-11-30",
-    "opponent": "Shawano/Bonduel",
-    "is_home": true
-  },
-  {
-    "team_id": "155144",
-    "school": "Merrill High School",
-    "sport": "Boys Hockey",
     "contest_id": "419560",
     "date": "2026-12-05",
     "opponent": "Marquette",
@@ -2535,33 +1320,6 @@
     "contest_id": "420821",
     "date": "2026-12-04",
     "opponent": "DeForest",
-    "is_home": false
-  },
-  {
-    "team_id": "155552",
-    "school": "Monroe High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420551",
-    "date": "2026-12-01",
-    "opponent": "Edgewood",
-    "is_home": false
-  },
-  {
-    "team_id": "155552",
-    "school": "Monroe High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420553",
-    "date": "2026-12-03",
-    "opponent": "Reedsburg Co-op",
-    "is_home": false
-  },
-  {
-    "team_id": "141596",
-    "school": "Montello High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425194",
-    "date": "2026-12-04",
-    "opponent": "Randolph",
     "is_home": false
   },
   {
@@ -2583,60 +1341,6 @@
     "is_home": false
   },
   {
-    "team_id": "141788",
-    "school": "Neenah High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415466",
-    "date": "2026-12-01",
-    "opponent": "Appleton North",
-    "is_home": true
-  },
-  {
-    "team_id": "141599",
-    "school": "New Glarus High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421096",
-    "date": "2026-12-04",
-    "opponent": "Poynette",
-    "is_home": false
-  },
-  {
-    "team_id": "141404",
-    "school": "New London High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422907",
-    "date": "2026-12-03",
-    "opponent": "Wausau East",
-    "is_home": false
-  },
-  {
-    "team_id": "141492",
-    "school": "North Fond Du Lac High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417340",
-    "date": "2026-12-03",
-    "opponent": "Saint Mary's Springs",
-    "is_home": false
-  },
-  {
-    "team_id": "141942",
-    "school": "North Fond Du Lac High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415530",
-    "date": "2026-12-04",
-    "opponent": "Lomira",
-    "is_home": true
-  },
-  {
-    "team_id": "141697",
-    "school": "Oakfield High School",
-    "sport": "Boys Basketball",
-    "contest_id": "424606",
-    "date": "2026-12-01",
-    "opponent": "Markesan",
-    "is_home": true
-  },
-  {
     "team_id": "144924",
     "school": "Oakfield High School",
     "sport": "Boys Wrestling",
@@ -2655,66 +1359,12 @@
     "is_home": true
   },
   {
-    "team_id": "141497",
-    "school": "Oconto Falls High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417336",
-    "date": "2026-12-03",
-    "opponent": "Waupaca",
-    "is_home": false
-  },
-  {
-    "team_id": "141947",
-    "school": "Oconto Falls High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415543",
-    "date": "2026-12-04",
-    "opponent": "Marinette",
-    "is_home": false
-  },
-  {
     "team_id": "141408",
     "school": "Onalaska High School",
     "sport": "Boys Basketball",
     "contest_id": "417421",
     "date": "2026-12-05",
     "opponent": "Dominican",
-    "is_home": false
-  },
-  {
-    "team_id": "141856",
-    "school": "Onalaska High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421740",
-    "date": "2026-12-01",
-    "opponent": "Mauston",
-    "is_home": true
-  },
-  {
-    "team_id": "141585",
-    "school": "Onalaska Luther High School",
-    "sport": "Boys Basketball",
-    "contest_id": "414720",
-    "date": "2026-12-04",
-    "opponent": "Tomah",
-    "is_home": false
-  },
-  {
-    "team_id": "140065",
-    "school": "Oshkosh North High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424141",
-    "date": "2026-12-05",
-    "opponent": "Homestead",
-    "is_home": false
-  },
-  {
-    "team_id": "141604",
-    "school": "Parkview High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420524",
-    "date": "2026-11-30",
-    "opponent": "Brodhead",
     "is_home": false
   },
   {
@@ -2736,120 +1386,12 @@
     "is_home": false
   },
   {
-    "team_id": "141858",
-    "school": "Pewaukee High School",
-    "sport": "Girls Basketball",
-    "contest_id": "405398",
-    "date": "2026-12-04",
-    "opponent": "Greendale",
-    "is_home": true
-  },
-  {
-    "team_id": "141953",
-    "school": "Platteville High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421796",
-    "date": "2026-12-05",
-    "opponent": "Argyle/Pecatonica",
-    "is_home": false
-  },
-  {
-    "team_id": "141412",
-    "school": "Plymouth High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422925",
-    "date": "2026-12-04",
-    "opponent": "Xavier",
-    "is_home": true
-  },
-  {
-    "team_id": "141703",
-    "school": "Port Edwards High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420685",
-    "date": "2026-12-04",
-    "opponent": "Faith Christian Academy (Wausau)",
-    "is_home": true
-  },
-  {
-    "team_id": "142143",
-    "school": "Port Edwards High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420673",
-    "date": "2026-11-30",
-    "opponent": "Wautoma",
-    "is_home": false
-  },
-  {
-    "team_id": "142143",
-    "school": "Port Edwards High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420674",
-    "date": "2026-12-04",
-    "opponent": "Faith Christian Academy (Wausau)",
-    "is_home": true
-  },
-  {
     "team_id": "141862",
     "school": "Portage High School",
     "sport": "Girls Basketball",
     "contest_id": "414171",
     "date": "2026-12-04",
     "opponent": "Stoughton",
-    "is_home": true
-  },
-  {
-    "team_id": "139772",
-    "school": "Potosi High School",
-    "sport": "Boys Basketball",
-    "contest_id": "420245",
-    "date": "2026-12-04",
-    "opponent": "River Ridge (IL)",
-    "is_home": true
-  },
-  {
-    "team_id": "141504",
-    "school": "Poynette High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421096",
-    "date": "2026-12-04",
-    "opponent": "New Glarus",
-    "is_home": true
-  },
-  {
-    "team_id": "141955",
-    "school": "Prairie du Chien High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415134",
-    "date": "2026-12-04",
-    "opponent": "Lancaster",
-    "is_home": true
-  },
-  {
-    "team_id": "155268",
-    "school": "Princeton High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421396",
-    "date": "2026-11-30",
-    "opponent": "Valley Christian (Oshkosh)",
-    "is_home": false
-  },
-  {
-    "team_id": "155296",
-    "school": "Princeton High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421236",
-    "date": "2026-12-03",
-    "opponent": "Central WI Christian",
-    "is_home": true
-  },
-  {
-    "team_id": "141606",
-    "school": "Racine Lutheran High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417320",
-    "date": "2026-12-01",
-    "opponent": "Milwaukee School of Languages",
     "is_home": true
   },
   {
@@ -2898,60 +1440,6 @@
     "is_home": false
   },
   {
-    "team_id": "141705",
-    "school": "Randolph High School",
-    "sport": "Boys Basketball",
-    "contest_id": "425194",
-    "date": "2026-12-04",
-    "opponent": "Montello",
-    "is_home": true
-  },
-  {
-    "team_id": "142054",
-    "school": "Random Lake High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421732",
-    "date": "2026-12-01",
-    "opponent": "Sheboygan Lutheran",
-    "is_home": true
-  },
-  {
-    "team_id": "155560",
-    "school": "Reedsburg High School",
-    "sport": "Boys Hockey",
-    "contest_id": "420553",
-    "date": "2026-12-03",
-    "opponent": "Monroe Co-op",
-    "is_home": true
-  },
-  {
-    "team_id": "141864",
-    "school": "Reedsburg High School",
-    "sport": "Girls Basketball",
-    "contest_id": "401753",
-    "date": "2026-12-03",
-    "opponent": "McFarland",
-    "is_home": true
-  },
-  {
-    "team_id": "141958",
-    "school": "Richland Center High School",
-    "sport": "Girls Basketball",
-    "contest_id": "425306",
-    "date": "2026-12-04",
-    "opponent": "Dodgeville",
-    "is_home": true
-  },
-  {
-    "team_id": "141707",
-    "school": "Rio High School",
-    "sport": "Boys Basketball",
-    "contest_id": "424607",
-    "date": "2026-12-04",
-    "opponent": "Markesan",
-    "is_home": true
-  },
-  {
     "team_id": "142147",
     "school": "Rio High School",
     "sport": "Girls Basketball",
@@ -2988,87 +1476,6 @@
     "is_home": false
   },
   {
-    "team_id": "141422",
-    "school": "Seymour High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422850",
-    "date": "2026-12-01",
-    "opponent": "Appleton North",
-    "is_home": true
-  },
-  {
-    "team_id": "155562",
-    "school": "Shawano High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419531",
-    "date": "2026-11-30",
-    "opponent": "Merrill",
-    "is_home": false
-  },
-  {
-    "team_id": "155562",
-    "school": "Shawano High School",
-    "sport": "Boys Hockey",
-    "contest_id": "419990",
-    "date": "2026-12-03",
-    "opponent": "Appleton North Co-op",
-    "is_home": true
-  },
-  {
-    "team_id": "141871",
-    "school": "Shawano High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415550",
-    "date": "2026-12-04",
-    "opponent": "Winneconne",
-    "is_home": true
-  },
-  {
-    "team_id": "147149",
-    "school": "Sheboygan Lutheran High School",
-    "sport": "Girls Basketball",
-    "contest_id": "421732",
-    "date": "2026-12-01",
-    "opponent": "Random Lake",
-    "is_home": false
-  },
-  {
-    "team_id": "147149",
-    "school": "Sheboygan Lutheran High School",
-    "sport": "Girls Basketball",
-    "contest_id": "401296",
-    "date": "2026-12-03",
-    "opponent": "Sheboygan Area Lutheran",
-    "is_home": false
-  },
-  {
-    "team_id": "141796",
-    "school": "Sheboygan North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "414541",
-    "date": "2026-12-03",
-    "opponent": "Appleton North",
-    "is_home": true
-  },
-  {
-    "team_id": "141796",
-    "school": "Sheboygan North High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415513",
-    "date": "2026-12-04",
-    "opponent": "Bay Port",
-    "is_home": true
-  },
-  {
-    "team_id": "142156",
-    "school": "Shullsburg High School",
-    "sport": "Girls Basketball",
-    "contest_id": "400890",
-    "date": "2026-12-04",
-    "opponent": "Barneveld",
-    "is_home": true
-  },
-  {
     "team_id": "142156",
     "school": "Shullsburg High School",
     "sport": "Girls Basketball",
@@ -3087,51 +1494,6 @@
     "is_home": true
   },
   {
-    "team_id": "141425",
-    "school": "Slinger High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417422",
-    "date": "2026-12-05",
-    "opponent": "Milwaukee Academy of Science",
-    "is_home": false
-  },
-  {
-    "team_id": "141873",
-    "school": "Slinger High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415477",
-    "date": "2026-12-03",
-    "opponent": "Cedarburg",
-    "is_home": true
-  },
-  {
-    "team_id": "141612",
-    "school": "St. Mary Catholic High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417383",
-    "date": "2026-12-04",
-    "opponent": "Manitowoc Lutheran",
-    "is_home": false
-  },
-  {
-    "team_id": "142059",
-    "school": "St. Mary Catholic High School",
-    "sport": "Girls Basketball",
-    "contest_id": "415481",
-    "date": "2026-12-03",
-    "opponent": "Manitowoc Lutheran",
-    "is_home": false
-  },
-  {
-    "team_id": "141613",
-    "school": "St. Mary's Springs High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417340",
-    "date": "2026-12-03",
-    "opponent": "North Fond du Lac",
-    "is_home": true
-  },
-  {
     "team_id": "142060",
     "school": "St. Mary's Springs High School",
     "sport": "Girls Basketball",
@@ -3147,15 +1509,6 @@
     "contest_id": "420171",
     "date": "2026-12-01",
     "opponent": "Bay Port",
-    "is_home": true
-  },
-  {
-    "team_id": "155611",
-    "school": "Stevens Point High School",
-    "sport": "Girls Hockey",
-    "contest_id": "420014",
-    "date": "2026-12-05",
-    "opponent": "Superior/Northwestern",
     "is_home": true
   },
   {
@@ -3204,15 +1557,6 @@
     "is_home": true
   },
   {
-    "team_id": "141429",
-    "school": "Tomah High School",
-    "sport": "Boys Basketball",
-    "contest_id": "414720",
-    "date": "2026-12-04",
-    "opponent": "Luther",
-    "is_home": true
-  },
-  {
     "team_id": "142164",
     "school": "Tri-County High School",
     "sport": "Girls Basketball",
@@ -3255,42 +1599,6 @@
     "contest_id": "422805",
     "date": "2026-11-30",
     "opponent": "Howards Grove",
-    "is_home": true
-  },
-  {
-    "team_id": "141525",
-    "school": "Valders High School",
-    "sport": "Boys Basketball",
-    "contest_id": "414589",
-    "date": "2026-12-03",
-    "opponent": "Kiel",
-    "is_home": true
-  },
-  {
-    "team_id": "141731",
-    "school": "Valley Christian School",
-    "sport": "Boys Basketball",
-    "contest_id": "421396",
-    "date": "2026-11-30",
-    "opponent": "Princeton/Green Lake",
-    "is_home": true
-  },
-  {
-    "team_id": "149606",
-    "school": "Valley Christian School",
-    "sport": "Girls Basketball",
-    "contest_id": "419264",
-    "date": "2026-12-01",
-    "opponent": "Lena",
-    "is_home": true
-  },
-  {
-    "team_id": "141526",
-    "school": "Viroqua High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422893",
-    "date": "2026-12-03",
-    "opponent": "Hillsboro",
     "is_home": true
   },
   {
@@ -3366,24 +1674,6 @@
     "is_home": false
   },
   {
-    "team_id": "141433",
-    "school": "Waupaca High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417336",
-    "date": "2026-12-03",
-    "opponent": "Oconto Falls",
-    "is_home": true
-  },
-  {
-    "team_id": "144123",
-    "school": "Waupaca High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424132",
-    "date": "2026-12-01",
-    "opponent": "Medford Co-op",
-    "is_home": true
-  },
-  {
     "team_id": "144123",
     "school": "Waupaca High School",
     "sport": "Boys Hockey",
@@ -3391,42 +1681,6 @@
     "date": "2026-12-03",
     "opponent": "Lakeland",
     "is_home": false
-  },
-  {
-    "team_id": "144123",
-    "school": "Waupaca High School",
-    "sport": "Boys Hockey",
-    "contest_id": "424146",
-    "date": "2026-12-05",
-    "opponent": "Manitowoc Lincoln",
-    "is_home": false
-  },
-  {
-    "team_id": "141434",
-    "school": "Wausau East High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422907",
-    "date": "2026-12-03",
-    "opponent": "New London",
-    "is_home": true
-  },
-  {
-    "team_id": "141882",
-    "school": "Wausau East High School",
-    "sport": "Girls Basketball",
-    "contest_id": "419487",
-    "date": "2026-11-30",
-    "opponent": "Crandon",
-    "is_home": false
-  },
-  {
-    "team_id": "141977",
-    "school": "Wautoma High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420673",
-    "date": "2026-11-30",
-    "opponent": "Port Edwards",
-    "is_home": true
   },
   {
     "team_id": "141733",
@@ -3519,39 +1773,12 @@
     "is_home": true
   },
   {
-    "team_id": "141439",
-    "school": "West De Pere High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422905",
-    "date": "2026-12-03",
-    "opponent": "Appleton North",
-    "is_home": false
-  },
-  {
     "team_id": "141980",
     "school": "Westfield High School",
     "sport": "Girls Basketball",
     "contest_id": "415485",
     "date": "2026-12-03",
     "opponent": "Adams-Friendship",
-    "is_home": false
-  },
-  {
-    "team_id": "141735",
-    "school": "Weston High School",
-    "sport": "Boys Basketball",
-    "contest_id": "422914",
-    "date": "2026-12-04",
-    "opponent": "Coulee Christian/Providence Academy (La Crosse)",
-    "is_home": false
-  },
-  {
-    "team_id": "141981",
-    "school": "Whitewater High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420945",
-    "date": "2026-12-03",
-    "opponent": "Abundant Life Christian/Saint Ambrose",
     "is_home": false
   },
   {
@@ -3564,24 +1791,6 @@
     "is_home": true
   },
   {
-    "team_id": "141442",
-    "school": "Whitnall High School",
-    "sport": "Boys Basketball",
-    "contest_id": "417418",
-    "date": "2026-12-05",
-    "opponent": "Hamilton",
-    "is_home": true
-  },
-  {
-    "team_id": "141890",
-    "school": "Whitnall High School",
-    "sport": "Girls Basketball",
-    "contest_id": "420271",
-    "date": "2026-12-01",
-    "opponent": "West Allis Hale",
-    "is_home": true
-  },
-  {
     "team_id": "142169",
     "school": "Wild Rose High School",
     "sport": "Girls Basketball",
@@ -3591,57 +1800,2379 @@
     "is_home": false
   },
   {
-    "team_id": "141982",
-    "school": "Winneconne High School",
+    "team_id": "139779",
+    "school": "Albany High School",
     "sport": "Girls Basketball",
-    "contest_id": "415550",
-    "date": "2026-12-04",
-    "opponent": "Shawano",
-    "is_home": false
-  },
-  {
-    "team_id": "141536",
-    "school": "Wrightstown High School",
-    "sport": "Boys Basketball",
-    "contest_id": "421308",
-    "date": "2026-12-03",
-    "opponent": "Fox Valley Lutheran",
+    "contest_id": "424590",
+    "date": "2026-12-12",
+    "opponent": "Wauzeka-Steuben",
     "is_home": true
   },
   {
-    "team_id": "141984",
-    "school": "Wrightstown High School",
+    "team_id": "142077",
+    "school": "Almond-Bancroft High School",
     "sport": "Girls Basketball",
-    "contest_id": "421303",
-    "date": "2026-12-01",
+    "contest_id": "415681",
+    "date": "2026-12-11",
+    "opponent": "Tri-County",
+    "is_home": false
+  },
+  {
+    "team_id": "140040",
+    "school": "Antigo High School",
+    "sport": "Boys Hockey",
+    "contest_id": "419567",
+    "date": "2026-12-08",
+    "opponent": "Lakeland",
+    "is_home": true
+  },
+  {
+    "team_id": "140040",
+    "school": "Antigo High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424171",
+    "date": "2026-12-12",
+    "opponent": "Viroqua Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141808",
+    "school": "Antigo High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421849",
+    "date": "2026-12-08",
+    "opponent": "Appleton West",
+    "is_home": false
+  },
+  {
+    "team_id": "141808",
+    "school": "Antigo High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415683",
+    "date": "2026-12-11",
+    "opponent": "Rhinelander",
+    "is_home": true
+  },
+  {
+    "team_id": "141743",
+    "school": "Appleton West High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421849",
+    "date": "2026-12-08",
+    "opponent": "Antigo",
+    "is_home": true
+  },
+  {
+    "team_id": "141743",
+    "school": "Appleton West High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415710",
+    "date": "2026-12-11",
+    "opponent": "Neenah",
+    "is_home": true
+  },
+  {
+    "team_id": "141633",
+    "school": "Argyle High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413858",
+    "date": "2026-12-11",
+    "opponent": "Belmont",
+    "is_home": true
+  },
+  {
+    "team_id": "141296",
+    "school": "Badger High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417541",
+    "date": "2026-12-11",
+    "opponent": "Beloit Memorial",
+    "is_home": true
+  },
+  {
+    "team_id": "141745",
+    "school": "Badger High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415678",
+    "date": "2026-12-11",
+    "opponent": "Beloit Memorial",
+    "is_home": true
+  },
+  {
+    "team_id": "141636",
+    "school": "Bangor High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424928",
+    "date": "2026-12-11",
+    "opponent": "New Lisbon",
+    "is_home": true
+  },
+  {
+    "team_id": "155519",
+    "school": "Baraboo High School",
+    "sport": "Boys Hockey",
+    "contest_id": "414088",
+    "date": "2026-12-10",
+    "opponent": "Edgewood",
+    "is_home": false
+  },
+  {
+    "team_id": "144721",
+    "school": "Baraboo High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "414806",
+    "date": "2026-12-10",
+    "opponent": "Mount Horeb/Barneveld",
+    "is_home": true
+  },
+  {
+    "team_id": "141637",
+    "school": "Barneveld High School",
+    "sport": "Boys Basketball",
+    "contest_id": "400947",
+    "date": "2026-12-11",
+    "opponent": "Shullsburg",
+    "is_home": true
+  },
+  {
+    "team_id": "141637",
+    "school": "Barneveld High School",
+    "sport": "Boys Basketball",
+    "contest_id": "414404",
+    "date": "2026-12-12",
+    "opponent": "Iowa-Grant",
+    "is_home": true
+  },
+  {
+    "team_id": "142081",
+    "school": "Barneveld High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414381",
+    "date": "2026-12-12",
+    "opponent": "Iowa-Grant",
+    "is_home": true
+  },
+  {
+    "team_id": "141146",
+    "school": "Belleville High School",
+    "sport": "Boys Baseball",
+    "contest_id": "425876",
+    "date": "2026-12-07",
+    "opponent": "Cuba City",
+    "is_home": true
+  },
+  {
+    "team_id": "139882",
+    "school": "Belleville High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424752",
+    "date": "2026-12-12",
+    "opponent": "Belmont/Platteville",
+    "is_home": true
+  },
+  {
+    "team_id": "141639",
+    "school": "Belmont High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413857",
+    "date": "2026-12-07",
+    "opponent": "Boscobel",
+    "is_home": true
+  },
+  {
+    "team_id": "141639",
+    "school": "Belmont High School",
+    "sport": "Boys Basketball",
+    "contest_id": "400946",
+    "date": "2026-12-08",
+    "opponent": "Shullsburg",
+    "is_home": true
+  },
+  {
+    "team_id": "141639",
+    "school": "Belmont High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413858",
+    "date": "2026-12-11",
+    "opponent": "Argyle",
+    "is_home": false
+  },
+  {
+    "team_id": "139884",
+    "school": "Belmont High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424751",
+    "date": "2026-12-10",
+    "opponent": "River Ridge",
+    "is_home": true
+  },
+  {
+    "team_id": "139884",
+    "school": "Belmont High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424749",
+    "date": "2026-12-10",
+    "opponent": "Prairie du Chien",
+    "is_home": true
+  },
+  {
+    "team_id": "139884",
+    "school": "Belmont High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424752",
+    "date": "2026-12-12",
+    "opponent": "Belleville Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "142083",
+    "school": "Belmont High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414379",
+    "date": "2026-12-07",
+    "opponent": "Iowa-Grant",
+    "is_home": true
+  },
+  {
+    "team_id": "142083",
+    "school": "Belmont High School",
+    "sport": "Girls Basketball",
+    "contest_id": "400892",
+    "date": "2026-12-10",
+    "opponent": "Shullsburg",
+    "is_home": true
+  },
+  {
+    "team_id": "139970",
+    "school": "Belmont High School",
+    "sport": "Girls Wrestling",
+    "contest_id": "424731",
+    "date": "2026-12-11",
+    "opponent": "Waunakee",
+    "is_home": false
+  },
+  {
+    "team_id": "141298",
+    "school": "Beloit Memorial High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417541",
+    "date": "2026-12-11",
+    "opponent": "Badger",
+    "is_home": false
+  },
+  {
+    "team_id": "140050",
+    "school": "Beloit Memorial High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424158",
+    "date": "2026-12-09",
+    "opponent": "Waukesha North Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "141747",
+    "school": "Beloit Memorial High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415678",
+    "date": "2026-12-11",
+    "opponent": "Badger",
+    "is_home": false
+  },
+  {
+    "team_id": "141148",
+    "school": "Boscobel High School",
+    "sport": "Boys Baseball",
+    "contest_id": "425877",
+    "date": "2026-12-11",
+    "opponent": "Cuba City",
+    "is_home": false
+  },
+  {
+    "team_id": "141545",
+    "school": "Boscobel High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413857",
+    "date": "2026-12-07",
+    "opponent": "Belmont",
+    "is_home": false
+  },
+  {
+    "team_id": "141545",
+    "school": "Boscobel High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425449",
+    "date": "2026-12-11",
+    "opponent": "Cuba City",
+    "is_home": false
+  },
+  {
+    "team_id": "141905",
+    "school": "Brodhead High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425630",
+    "date": "2026-12-11",
+    "opponent": "Turner",
+    "is_home": true
+  },
+  {
+    "team_id": "141458",
+    "school": "Brookfield Academy High School",
+    "sport": "Boys Basketball",
+    "contest_id": "420619",
+    "date": "2026-12-08",
+    "opponent": "Kingdom Prep Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141906",
+    "school": "Brookfield Academy High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420504",
+    "date": "2026-12-10",
+    "opponent": "Watertown Luther Prep",
+    "is_home": true
+  },
+  {
+    "team_id": "141299",
+    "school": "Brookfield Central High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417544",
+    "date": "2026-12-11",
+    "opponent": "Germantown",
+    "is_home": false
+  },
+  {
+    "team_id": "141300",
+    "school": "Brookfield East High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417562",
+    "date": "2026-12-11",
+    "opponent": "Wauwatosa East",
+    "is_home": false
+  },
+  {
+    "team_id": "141300",
+    "school": "Brookfield East High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423029",
+    "date": "2026-12-12",
+    "opponent": "Milton",
+    "is_home": true
+  },
+  {
+    "team_id": "141995",
+    "school": "Brookwood High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420860",
+    "date": "2026-12-08",
+    "opponent": "Wauzeka-Steuben",
+    "is_home": false
+  },
+  {
+    "team_id": "141365",
+    "school": "Brown Deer High School",
+    "sport": "Boys Basketball",
+    "contest_id": "415297",
+    "date": "2026-12-08",
+    "opponent": "Augustine Prep South",
+    "is_home": true
+  },
+  {
+    "team_id": "141365",
+    "school": "Brown Deer High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425532",
+    "date": "2026-12-12",
+    "opponent": "Audubon Technology",
+    "is_home": true
+  },
+  {
+    "team_id": "141813",
+    "school": "Brown Deer High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415278",
+    "date": "2026-12-11",
+    "opponent": "Cudahy",
+    "is_home": false
+  },
+  {
+    "team_id": "141366",
+    "school": "Burlington High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417242",
+    "date": "2026-12-08",
+    "opponent": "Westosha Central",
+    "is_home": true
+  },
+  {
+    "team_id": "142091",
+    "school": "Cambria Friesland High School",
+    "sport": "Girls Basketball",
+    "contest_id": "401175",
+    "date": "2026-12-08",
+    "opponent": "Horicon",
+    "is_home": true
+  },
+  {
+    "team_id": "141549",
+    "school": "Cambridge High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413685",
+    "date": "2026-12-08",
+    "opponent": "Lakeside Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141459",
+    "school": "Campbellsport High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417557",
+    "date": "2026-12-11",
+    "opponent": "Mayville",
+    "is_home": false
+  },
+  {
+    "team_id": "141459",
+    "school": "Campbellsport High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417613",
+    "date": "2026-12-12",
+    "opponent": "Pius XI Catholic",
+    "is_home": true
+  },
+  {
+    "team_id": "141650",
+    "school": "Central WI Christian High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424494",
+    "date": "2026-12-08",
+    "opponent": "Wayland Academy",
+    "is_home": true
+  },
+  {
+    "team_id": "141650",
+    "school": "Central WI Christian High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423032",
+    "date": "2026-12-12",
+    "opponent": "Reedsville",
+    "is_home": true
+  },
+  {
+    "team_id": "142094",
+    "school": "Central WI Christian High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424401",
+    "date": "2026-12-08",
+    "opponent": "Wayland Academy",
+    "is_home": true
+  },
+  {
+    "team_id": "141558",
+    "school": "Crivitz High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417521",
+    "date": "2026-12-11",
+    "opponent": "Saint Thomas Aquinas",
+    "is_home": false
+  },
+  {
+    "team_id": "141163",
+    "school": "Cuba City High School",
+    "sport": "Boys Baseball",
+    "contest_id": "425876",
+    "date": "2026-12-07",
+    "opponent": "Belleville",
+    "is_home": false
+  },
+  {
+    "team_id": "141163",
+    "school": "Cuba City High School",
+    "sport": "Boys Baseball",
+    "contest_id": "425877",
+    "date": "2026-12-11",
+    "opponent": "Boscobel",
+    "is_home": true
+  },
+  {
+    "team_id": "141559",
+    "school": "Cuba City High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425449",
+    "date": "2026-12-11",
+    "opponent": "Boscobel",
+    "is_home": true
+  },
+  {
+    "team_id": "142009",
+    "school": "Darlington High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414071",
+    "date": "2026-12-07",
+    "opponent": "Mount Horeb",
+    "is_home": false
+  },
+  {
+    "team_id": "142009",
+    "school": "Darlington High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424471",
+    "date": "2026-12-10",
+    "opponent": "Riverdale",
+    "is_home": true
+  },
+  {
+    "team_id": "155591",
+    "school": "De Pere High School",
+    "sport": "Girls Hockey",
+    "contest_id": "421334",
+    "date": "2026-12-11",
+    "opponent": "Cedarburg Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "155591",
+    "school": "De Pere High School",
+    "sport": "Girls Hockey",
+    "contest_id": "417256",
+    "date": "2026-12-12",
+    "opponent": "Middleton Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "155529",
+    "school": "DeForest High School",
+    "sport": "Boys Hockey",
+    "contest_id": "425411",
+    "date": "2026-12-08",
+    "opponent": "Milton Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "155529",
+    "school": "DeForest High School",
+    "sport": "Boys Hockey",
+    "contest_id": "414461",
+    "date": "2026-12-10",
+    "opponent": "Waunakee",
+    "is_home": true
+  },
+  {
+    "team_id": "141818",
+    "school": "DeForest High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414423",
+    "date": "2026-12-11",
+    "opponent": "Waunakee",
+    "is_home": true
+  },
+  {
+    "team_id": "141371",
+    "school": "Delavan-Darien High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417604",
+    "date": "2026-12-12",
+    "opponent": "Elkhorn",
+    "is_home": true
+  },
+  {
+    "team_id": "141564",
+    "school": "Dodgeland High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424622",
+    "date": "2026-12-08",
+    "opponent": "Madison Country Day",
+    "is_home": true
+  },
+  {
+    "team_id": "141564",
+    "school": "Dodgeland High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424623",
+    "date": "2026-12-11",
+    "opponent": "Lourdes Acad.",
+    "is_home": false
+  },
+  {
+    "team_id": "142117",
+    "school": "Dodgeland High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415324",
+    "date": "2026-12-10",
+    "opponent": "Abundant Life Christian",
+    "is_home": false
+  },
+  {
+    "team_id": "141917",
+    "school": "East Troy High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420951",
+    "date": "2026-12-11",
+    "opponent": "Whitewater",
+    "is_home": true
+  },
+  {
+    "team_id": "141659",
+    "school": "Elkhart Lake High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417519",
+    "date": "2026-12-11",
+    "opponent": "Hilbert",
+    "is_home": false
+  },
+  {
+    "team_id": "141372",
+    "school": "Elkhorn High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417604",
+    "date": "2026-12-12",
+    "opponent": "Delavan-Darien",
+    "is_home": false
+  },
+  {
+    "team_id": "142500",
+    "school": "Elkhorn High School",
+    "sport": "Boys Swimming & Diving",
+    "contest_id": "424546",
+    "date": "2026-12-12",
+    "opponent": "Wayland Academy",
+    "is_home": true
+  },
+  {
+    "team_id": "141971",
+    "school": "F.J. Turner High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425630",
+    "date": "2026-12-11",
+    "opponent": "Brodhead",
+    "is_home": false
+  },
+  {
+    "team_id": "141373",
+    "school": "Fort Atkinson High School",
+    "sport": "Boys Basketball",
+    "contest_id": "407544",
+    "date": "2026-12-10",
+    "opponent": "Watertown",
+    "is_home": true
+  },
+  {
+    "team_id": "141475",
+    "school": "Freedom High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423037",
+    "date": "2026-12-12",
+    "opponent": "Dominican",
+    "is_home": false
+  },
+  {
+    "team_id": "141308",
+    "school": "Germantown High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422987",
+    "date": "2026-12-08",
+    "opponent": "Grafton",
+    "is_home": true
+  },
+  {
+    "team_id": "141308",
+    "school": "Germantown High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417544",
+    "date": "2026-12-11",
+    "opponent": "Brookfield Central",
+    "is_home": true
+  },
+  {
+    "team_id": "141308",
+    "school": "Germantown High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423025",
+    "date": "2026-12-12",
+    "opponent": "Hartford",
+    "is_home": true
+  },
+  {
+    "team_id": "141758",
+    "school": "Germantown High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420409",
+    "date": "2026-12-08",
+    "opponent": "Homestead",
+    "is_home": true
+  },
+  {
+    "team_id": "142109",
+    "school": "Gillett High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415639",
+    "date": "2026-12-10",
+    "opponent": "Lena",
+    "is_home": false
+  },
+  {
+    "team_id": "141374",
+    "school": "Grafton High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422987",
+    "date": "2026-12-08",
+    "opponent": "Germantown",
+    "is_home": false
+  },
+  {
+    "team_id": "142113",
+    "school": "Highland High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420378",
+    "date": "2026-12-10",
+    "opponent": "Potosi/Cassville",
+    "is_home": false
+  },
+  {
+    "team_id": "141668",
+    "school": "Hilbert High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417519",
+    "date": "2026-12-11",
+    "opponent": "Elkhart Lake-Glenbeulah",
+    "is_home": true
+  },
+  {
+    "team_id": "142114",
+    "school": "Hilbert High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421906",
+    "date": "2026-12-12",
+    "opponent": "Tri-County",
+    "is_home": false
+  },
+  {
+    "team_id": "141377",
+    "school": "Holmen High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417438",
+    "date": "2026-12-08",
+    "opponent": "Onalaska",
+    "is_home": false
+  },
+  {
+    "team_id": "141377",
+    "school": "Holmen High School",
+    "sport": "Boys Basketball",
+    "contest_id": "419214",
+    "date": "2026-12-11",
+    "opponent": "West Salem",
+    "is_home": false
+  },
+  {
+    "team_id": "141826",
+    "school": "Holmen High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415612",
+    "date": "2026-12-08",
+    "opponent": "Onalaska",
+    "is_home": false
+  },
+  {
+    "team_id": "141573",
+    "school": "Horicon High School",
+    "sport": "Boys Basketball",
+    "contest_id": "401150",
+    "date": "2026-12-08",
+    "opponent": "Marshall",
+    "is_home": true
+  },
+  {
+    "team_id": "142021",
+    "school": "Horicon High School",
+    "sport": "Girls Basketball",
+    "contest_id": "401175",
+    "date": "2026-12-08",
+    "opponent": "Cambria-Friesland",
+    "is_home": false
+  },
+  {
+    "team_id": "141378",
+    "school": "Hortonville High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422978",
+    "date": "2026-12-08",
+    "opponent": "West De Pere",
+    "is_home": false
+  },
+  {
+    "team_id": "141574",
+    "school": "Howards Grove High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417546",
+    "date": "2026-12-11",
+    "opponent": "Manitowoc Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141574",
+    "school": "Howards Grove High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423040",
+    "date": "2026-12-12",
+    "opponent": "Ripon",
+    "is_home": true
+  },
+  {
+    "team_id": "142022",
+    "school": "Howards Grove High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415638",
+    "date": "2026-12-10",
+    "opponent": "Manitowoc Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141575",
+    "school": "Iola-Scandinavia High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417522",
+    "date": "2026-12-11",
+    "opponent": "Weyauwega-Fremont",
+    "is_home": true
+  },
+  {
+    "team_id": "141576",
+    "school": "Iowa Grant High School",
+    "sport": "Boys Basketball",
+    "contest_id": "414402",
+    "date": "2026-12-07",
+    "opponent": "Lancaster",
+    "is_home": false
+  },
+  {
+    "team_id": "141576",
+    "school": "Iowa Grant High School",
+    "sport": "Boys Basketball",
+    "contest_id": "414404",
+    "date": "2026-12-12",
+    "opponent": "Barneveld",
+    "is_home": false
+  },
+  {
+    "team_id": "142024",
+    "school": "Iowa Grant High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414379",
+    "date": "2026-12-07",
+    "opponent": "Belmont",
+    "is_home": false
+  },
+  {
+    "team_id": "142024",
+    "school": "Iowa Grant High School",
+    "sport": "Girls Basketball",
+    "contest_id": "414381",
+    "date": "2026-12-12",
+    "opponent": "Barneveld",
+    "is_home": false
+  },
+  {
+    "team_id": "141672",
+    "school": "Ithaca High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425405",
+    "date": "2026-12-08",
+    "opponent": "Seneca",
+    "is_home": true
+  },
+  {
+    "team_id": "141316",
+    "school": "Janesville Craig High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417485",
+    "date": "2026-12-08",
+    "opponent": "Sun Prairie East",
+    "is_home": true
+  },
+  {
+    "team_id": "141316",
+    "school": "Janesville Craig High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417603",
+    "date": "2026-12-12",
+    "opponent": "Sun Prairie West",
+    "is_home": false
+  },
+  {
+    "team_id": "141766",
+    "school": "Janesville Craig High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415628",
+    "date": "2026-12-09",
+    "opponent": "Madison West",
+    "is_home": true
+  },
+  {
+    "team_id": "141766",
+    "school": "Janesville Craig High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415733",
+    "date": "2026-12-12",
+    "opponent": "Middleton",
+    "is_home": true
+  },
+  {
+    "team_id": "155317",
+    "school": "Jefferson High School",
+    "sport": "Girls Gymnastics",
+    "contest_id": "425730",
+    "date": "2026-12-10",
+    "opponent": "Markesan",
+    "is_home": true
+  },
+  {
+    "team_id": "141578",
+    "school": "Kenosha St. Joseph Catholic High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417441",
+    "date": "2026-12-08",
+    "opponent": "Franklin",
+    "is_home": false
+  },
+  {
+    "team_id": "141578",
+    "school": "Kenosha St. Joseph Catholic High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417475",
+    "date": "2026-12-08",
+    "opponent": "Franklin",
+    "is_home": true
+  },
+  {
+    "team_id": "141578",
+    "school": "Kenosha St. Joseph Catholic High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417502",
+    "date": "2026-12-10",
+    "opponent": "Living Word Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141578",
+    "school": "Kenosha St. Joseph Catholic High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417619",
+    "date": "2026-12-12",
+    "opponent": "University School of Milwaukee",
+    "is_home": true
+  },
+  {
+    "team_id": "142026",
+    "school": "Kenosha St. Joseph Catholic High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415647",
+    "date": "2026-12-10",
+    "opponent": "Racine Lutheran",
+    "is_home": false
+  },
+  {
+    "team_id": "141320",
+    "school": "Kenosha Tremper High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417618",
+    "date": "2026-12-12",
+    "opponent": "Union Grove",
+    "is_home": false
+  },
+  {
+    "team_id": "141321",
+    "school": "Kettle Moraine High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425774",
+    "date": "2026-12-11",
+    "opponent": "Mukwonago",
+    "is_home": false
+  },
+  {
+    "team_id": "141928",
+    "school": "Kewaunee High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420118",
+    "date": "2026-12-07",
+    "opponent": "Valders",
+    "is_home": false
+  },
+  {
+    "team_id": "141675",
+    "school": "Kickapoo High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425253",
+    "date": "2026-12-11",
+    "opponent": "North Crawford",
+    "is_home": false
+  },
+  {
+    "team_id": "142120",
+    "school": "Kickapoo High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425272",
+    "date": "2026-12-10",
+    "opponent": "North Crawford",
+    "is_home": true
+  },
+  {
+    "team_id": "142027",
+    "school": "Kohler High School",
+    "sport": "Girls Basketball",
+    "contest_id": "401299",
+    "date": "2026-12-10",
+    "opponent": "Cedarburg",
+    "is_home": false
+  },
+  {
+    "team_id": "141482",
+    "school": "Lakeside Lutheran High School",
+    "sport": "Boys Basketball",
+    "contest_id": "413685",
+    "date": "2026-12-08",
+    "opponent": "Cambridge",
+    "is_home": false
+  },
+  {
+    "team_id": "141583",
+    "school": "Lancaster High School",
+    "sport": "Boys Basketball",
+    "contest_id": "414402",
+    "date": "2026-12-07",
+    "opponent": "Iowa-Grant",
+    "is_home": true
+  },
+  {
+    "team_id": "142122",
+    "school": "Lena High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415639",
+    "date": "2026-12-10",
+    "opponent": "Gillett",
+    "is_home": true
+  },
+  {
+    "team_id": "141483",
+    "school": "Little Chute High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417539",
+    "date": "2026-12-11",
+    "opponent": "Marinette",
+    "is_home": false
+  },
+  {
+    "team_id": "141932",
+    "school": "Little Chute High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415652",
+    "date": "2026-12-10",
+    "opponent": "Marinette",
+    "is_home": false
+  },
+  {
+    "team_id": "141680",
+    "school": "Living Word High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417502",
+    "date": "2026-12-10",
+    "opponent": "Kenosha St. Joseph Catholic",
+    "is_home": false
+  },
+  {
+    "team_id": "141680",
+    "school": "Living Word High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425053",
+    "date": "2026-12-12",
+    "opponent": "Fuller Collegiate Academy",
+    "is_home": true
+  },
+  {
+    "team_id": "142124",
+    "school": "Living Word High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425065",
+    "date": "2026-12-11",
+    "opponent": "Messmer",
+    "is_home": false
+  },
+  {
+    "team_id": "141484",
+    "school": "Lodi High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425278",
+    "date": "2026-12-11",
+    "opponent": "Marshall",
+    "is_home": true
+  },
+  {
+    "team_id": "141933",
+    "school": "Lodi High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425290",
+    "date": "2026-12-08",
+    "opponent": "Marshall",
+    "is_home": true
+  },
+  {
+    "team_id": "141584",
+    "school": "Lourdes Academy High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424623",
+    "date": "2026-12-11",
+    "opponent": "Dodgeland/Hustisford",
+    "is_home": true
+  },
+  {
+    "team_id": "141683",
+    "school": "Madison Country Day High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424622",
+    "date": "2026-12-08",
+    "opponent": "Dodgeland/Hustisford",
+    "is_home": false
+  },
+  {
+    "team_id": "144101",
+    "school": "Madison Edgewood High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424154",
+    "date": "2026-12-08",
+    "opponent": "Reedsburg Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "144101",
+    "school": "Madison Edgewood High School",
+    "sport": "Boys Hockey",
+    "contest_id": "414088",
+    "date": "2026-12-10",
+    "opponent": "Baraboo/Portage",
+    "is_home": true
+  },
+  {
+    "team_id": "144101",
+    "school": "Madison Edgewood High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424172",
+    "date": "2026-12-12",
+    "opponent": "Notre Dame",
+    "is_home": true
+  },
+  {
+    "team_id": "141776",
+    "school": "Madison West High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415628",
+    "date": "2026-12-09",
+    "opponent": "Janesville Craig",
+    "is_home": false
+  },
+  {
+    "team_id": "141587",
+    "school": "Manitowoc Lutheran High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422977",
+    "date": "2026-12-08",
+    "opponent": "West Bend West",
+    "is_home": false
+  },
+  {
+    "team_id": "141587",
+    "school": "Manitowoc Lutheran High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417546",
+    "date": "2026-12-11",
     "opponent": "Howards Grove",
     "is_home": false
   },
   {
-    "team_id": "141984",
-    "school": "Wrightstown High School",
+    "team_id": "142035",
+    "school": "Manitowoc Lutheran High School",
     "sport": "Girls Basketball",
-    "contest_id": "415545",
-    "date": "2026-12-04",
-    "opponent": "Freedom",
+    "contest_id": "415638",
+    "date": "2026-12-10",
+    "opponent": "Howards Grove",
+    "is_home": false
+  },
+  {
+    "team_id": "141386",
+    "school": "Marinette High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417539",
+    "date": "2026-12-11",
+    "opponent": "Little Chute",
     "is_home": true
   },
   {
-    "team_id": "141537",
-    "school": "Xavier High School",
+    "team_id": "141835",
+    "school": "Marinette High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415652",
+    "date": "2026-12-10",
+    "opponent": "Little Chute",
+    "is_home": true
+  },
+  {
+    "team_id": "141486",
+    "school": "Marshall High School",
     "sport": "Boys Basketball",
-    "contest_id": "422925",
-    "date": "2026-12-04",
-    "opponent": "Plymouth",
+    "contest_id": "401150",
+    "date": "2026-12-08",
+    "opponent": "Horicon",
+    "is_home": false
+  },
+  {
+    "team_id": "141486",
+    "school": "Marshall High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425278",
+    "date": "2026-12-11",
+    "opponent": "Lodi",
+    "is_home": false
+  },
+  {
+    "team_id": "141935",
+    "school": "Marshall High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425290",
+    "date": "2026-12-08",
+    "opponent": "Lodi",
+    "is_home": false
+  },
+  {
+    "team_id": "141935",
+    "school": "Marshall High School",
+    "sport": "Girls Basketball",
+    "contest_id": "419334",
+    "date": "2026-12-11",
+    "opponent": "Parkview",
+    "is_home": true
+  },
+  {
+    "team_id": "141489",
+    "school": "Mayville High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417458",
+    "date": "2026-12-08",
+    "opponent": "Saint Mary's Springs",
+    "is_home": true
+  },
+  {
+    "team_id": "141489",
+    "school": "Mayville High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417557",
+    "date": "2026-12-11",
+    "opponent": "Campbellsport",
+    "is_home": true
+  },
+  {
+    "team_id": "141938",
+    "school": "Mayville High School",
+    "sport": "Girls Basketball",
+    "contest_id": "419373",
+    "date": "2026-12-12",
+    "opponent": "University School of Milwaukee",
+    "is_home": false
+  },
+  {
+    "team_id": "141389",
+    "school": "Menasha High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417534",
+    "date": "2026-12-11",
+    "opponent": "Shawano",
+    "is_home": false
+  },
+  {
+    "team_id": "142039",
+    "school": "Menominee Indian High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420635",
+    "date": "2026-12-08",
+    "opponent": "Oconto",
+    "is_home": true
+  },
+  {
+    "team_id": "141840",
+    "school": "Merrill High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415721",
+    "date": "2026-12-11",
+    "opponent": "Mosinee",
+    "is_home": true
+  },
+  {
+    "team_id": "141780",
+    "school": "Middleton High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415733",
+    "date": "2026-12-12",
+    "opponent": "Janesville Craig",
+    "is_home": false
+  },
+  {
+    "team_id": "155603",
+    "school": "Middleton High School",
+    "sport": "Girls Hockey",
+    "contest_id": "417256",
+    "date": "2026-12-12",
+    "opponent": "De Pere Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141393",
+    "school": "Milton High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423029",
+    "date": "2026-12-12",
+    "opponent": "Brookfield East",
+    "is_home": false
+  },
+  {
+    "team_id": "155548",
+    "school": "Milton High School",
+    "sport": "Boys Hockey",
+    "contest_id": "425411",
+    "date": "2026-12-08",
+    "opponent": "DeForest Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "141596",
+    "school": "Montello High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422955",
+    "date": "2026-12-07",
+    "opponent": "Saint Lawrence Seminary",
+    "is_home": true
+  },
+  {
+    "team_id": "139925",
+    "school": "Mount Horeb School District",
+    "sport": "Boys Wrestling",
+    "contest_id": "414806",
+    "date": "2026-12-10",
+    "opponent": "Baraboo",
+    "is_home": false
+  },
+  {
+    "team_id": "141849",
+    "school": "Mount Horeb School District",
+    "sport": "Girls Basketball",
+    "contest_id": "414071",
+    "date": "2026-12-07",
+    "opponent": "Darlington",
+    "is_home": true
+  },
+  {
+    "team_id": "141337",
+    "school": "Mukwonago High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425774",
+    "date": "2026-12-11",
+    "opponent": "Kettle Moraine",
+    "is_home": true
+  },
+  {
+    "team_id": "141338",
+    "school": "Muskego High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422974",
+    "date": "2026-12-08",
+    "opponent": "Oak Creek",
+    "is_home": false
+  },
+  {
+    "team_id": "140063",
+    "school": "Muskego High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424159",
+    "date": "2026-12-10",
+    "opponent": "Marquette",
+    "is_home": false
+  },
+  {
+    "team_id": "141787",
+    "school": "Muskego High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425569",
+    "date": "2026-12-11",
+    "opponent": "Catholic Memorial",
+    "is_home": false
+  },
+  {
+    "team_id": "154036",
+    "school": "N.E.W. Lutheran High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423019",
+    "date": "2026-12-11",
+    "opponent": "Valley Christian (Oshkosh)",
+    "is_home": false
+  },
+  {
+    "team_id": "142044",
+    "school": "Necedah High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421825",
+    "date": "2026-12-08",
+    "opponent": "Tri-County",
+    "is_home": false
+  },
+  {
+    "team_id": "155554",
+    "school": "Neenah High School",
+    "sport": "Boys Hockey",
+    "contest_id": "421135",
+    "date": "2026-12-11",
+    "opponent": "Eau Claire Memorial",
+    "is_home": false
+  },
+  {
+    "team_id": "141788",
+    "school": "Neenah High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415710",
+    "date": "2026-12-11",
+    "opponent": "Appleton West",
+    "is_home": false
+  },
+  {
+    "team_id": "141490",
+    "school": "Nekoosa High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423001",
+    "date": "2026-12-10",
+    "opponent": "Westfield",
+    "is_home": false
+  },
+  {
+    "team_id": "141941",
+    "school": "New Holstein High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415587",
+    "date": "2026-12-07",
+    "opponent": "St. Mary's Springs",
+    "is_home": false
+  },
+  {
+    "team_id": "141691",
+    "school": "New Lisbon High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424928",
+    "date": "2026-12-11",
+    "opponent": "Bangor",
+    "is_home": false
+  },
+  {
+    "team_id": "141694",
+    "school": "North Crawford High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425253",
+    "date": "2026-12-11",
+    "opponent": "Kickapoo",
+    "is_home": true
+  },
+  {
+    "team_id": "142136",
+    "school": "North Crawford High School",
+    "sport": "Girls Basketball",
+    "contest_id": "425272",
+    "date": "2026-12-10",
+    "opponent": "Kickapoo",
+    "is_home": false
+  },
+  {
+    "team_id": "144113",
+    "school": "Notre Dame Academy High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424172",
+    "date": "2026-12-12",
+    "opponent": "Edgewood",
+    "is_home": false
+  },
+  {
+    "team_id": "141697",
+    "school": "Oakfield High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422985",
+    "date": "2026-12-08",
+    "opponent": "Reedsville",
+    "is_home": true
+  },
+  {
+    "team_id": "141697",
+    "school": "Oakfield High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424496",
+    "date": "2026-12-11",
+    "opponent": "Wayland Academy",
+    "is_home": true
+  },
+  {
+    "team_id": "141341",
+    "school": "Oconomowoc High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423015",
+    "date": "2026-12-11",
+    "opponent": "Oak Creek",
+    "is_home": false
+  },
+  {
+    "team_id": "141946",
+    "school": "Oconto High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420635",
+    "date": "2026-12-08",
+    "opponent": "Menominee Nation",
+    "is_home": false
+  },
+  {
+    "team_id": "141408",
+    "school": "Onalaska High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417438",
+    "date": "2026-12-08",
+    "opponent": "Holmen",
+    "is_home": true
+  },
+  {
+    "team_id": "155556",
+    "school": "Onalaska High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424809",
+    "date": "2026-12-12",
+    "opponent": "Amery Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141856",
+    "school": "Onalaska High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415612",
+    "date": "2026-12-08",
+    "opponent": "Holmen",
+    "is_home": true
+  },
+  {
+    "team_id": "142051",
+    "school": "Parkview High School",
+    "sport": "Girls Basketball",
+    "contest_id": "419323",
+    "date": "2026-12-07",
+    "opponent": "Williams Bay",
+    "is_home": true
+  },
+  {
+    "team_id": "142051",
+    "school": "Parkview High School",
+    "sport": "Girls Basketball",
+    "contest_id": "419334",
+    "date": "2026-12-11",
+    "opponent": "Marshall",
+    "is_home": false
+  },
+  {
+    "team_id": "141502",
+    "school": "Peshtigo High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417538",
+    "date": "2026-12-11",
+    "opponent": "Gibraltar",
+    "is_home": true
+  },
+  {
+    "team_id": "141858",
+    "school": "Pewaukee High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421905",
+    "date": "2026-12-12",
+    "opponent": "Oak Creek",
+    "is_home": false
+  },
+  {
+    "team_id": "155294",
+    "school": "Potosi High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420378",
+    "date": "2026-12-10",
+    "opponent": "Highland",
+    "is_home": true
+  },
+  {
+    "team_id": "146441",
+    "school": "Prairie du Chien High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424749",
+    "date": "2026-12-10",
+    "opponent": "Belmont/Platteville",
+    "is_home": false
+  },
+  {
+    "team_id": "141606",
+    "school": "Racine Lutheran High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417615",
+    "date": "2026-12-12",
+    "opponent": "Waukesha South",
+    "is_home": true
+  },
+  {
+    "team_id": "142053",
+    "school": "Racine Lutheran High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415647",
+    "date": "2026-12-10",
+    "opponent": "Kenosha St. Joseph Catholic",
+    "is_home": true
+  },
+  {
+    "team_id": "141957",
+    "school": "Racine St. Catherine's High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415651",
+    "date": "2026-12-10",
+    "opponent": "Shoreland Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "155560",
+    "school": "Reedsburg High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424154",
+    "date": "2026-12-08",
+    "opponent": "Edgewood",
+    "is_home": true
+  },
+  {
+    "team_id": "155560",
+    "school": "Reedsburg High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424161",
+    "date": "2026-12-10",
+    "opponent": "Stoughton Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "141864",
+    "school": "Reedsburg High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424741",
+    "date": "2026-12-11",
+    "opponent": "Stoughton",
+    "is_home": false
+  },
+  {
+    "team_id": "141509",
+    "school": "Ripon High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423040",
+    "date": "2026-12-12",
+    "opponent": "Howards Grove",
+    "is_home": false
+  },
+  {
+    "team_id": "147875",
+    "school": "River Ridge High School",
+    "sport": "Boys Wrestling",
+    "contest_id": "424751",
+    "date": "2026-12-10",
+    "opponent": "Belmont/Platteville",
+    "is_home": false
+  },
+  {
+    "team_id": "142149",
+    "school": "Riverdale High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424471",
+    "date": "2026-12-10",
+    "opponent": "Darlington",
+    "is_home": false
+  },
+  {
+    "team_id": "140071",
+    "school": "Sauk Prairie High School",
+    "sport": "Boys Hockey",
+    "contest_id": "425657",
+    "date": "2026-12-11",
+    "opponent": "Waupun",
+    "is_home": false
+  },
+  {
+    "team_id": "155607",
+    "school": "Sauk Prairie High School",
+    "sport": "Girls Hockey",
+    "contest_id": "420016",
+    "date": "2026-12-11",
+    "opponent": "Medford Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141714",
+    "school": "Seneca High School",
+    "sport": "Boys Basketball",
+    "contest_id": "425405",
+    "date": "2026-12-08",
+    "opponent": "Ithaca",
+    "is_home": false
+  },
+  {
+    "team_id": "141423",
+    "school": "Shawano High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417534",
+    "date": "2026-12-11",
+    "opponent": "Menasha",
+    "is_home": true
+  },
+  {
+    "team_id": "141516",
+    "school": "Sheboygan Falls High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417532",
+    "date": "2026-12-11",
+    "opponent": "Valders",
+    "is_home": false
+  },
+  {
+    "team_id": "141719",
+    "school": "Shullsburg High School",
+    "sport": "Boys Basketball",
+    "contest_id": "400946",
+    "date": "2026-12-08",
+    "opponent": "Belmont",
+    "is_home": false
+  },
+  {
+    "team_id": "141719",
+    "school": "Shullsburg High School",
+    "sport": "Boys Basketball",
+    "contest_id": "400947",
+    "date": "2026-12-11",
+    "opponent": "Barneveld",
+    "is_home": false
+  },
+  {
+    "team_id": "142156",
+    "school": "Shullsburg High School",
+    "sport": "Girls Basketball",
+    "contest_id": "400892",
+    "date": "2026-12-10",
+    "opponent": "Belmont",
+    "is_home": false
+  },
+  {
+    "team_id": "141425",
+    "school": "Slinger High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417535",
+    "date": "2026-12-11",
+    "opponent": "Hartford",
+    "is_home": true
+  },
+  {
+    "team_id": "141873",
+    "school": "Slinger High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415701",
+    "date": "2026-12-11",
+    "opponent": "Hartford",
+    "is_home": false
+  },
+  {
+    "team_id": "141613",
+    "school": "St. Mary's Springs High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417458",
+    "date": "2026-12-08",
+    "opponent": "Mayville",
+    "is_home": false
+  },
+  {
+    "team_id": "142060",
+    "school": "St. Mary's Springs High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415587",
+    "date": "2026-12-07",
+    "opponent": "New Holstein",
+    "is_home": true
+  },
+  {
+    "team_id": "141349",
+    "school": "Stevens Point High School",
+    "sport": "Boys Basketball",
+    "contest_id": "414443",
+    "date": "2026-12-12",
+    "opponent": "Waunakee",
+    "is_home": true
+  },
+  {
+    "team_id": "155611",
+    "school": "Stevens Point High School",
+    "sport": "Girls Hockey",
+    "contest_id": "420017",
+    "date": "2026-12-11",
+    "opponent": "Hudson",
+    "is_home": true
+  },
+  {
+    "team_id": "155568",
+    "school": "Stoughton High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424161",
+    "date": "2026-12-10",
+    "opponent": "Reedsburg Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141876",
+    "school": "Stoughton High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424741",
+    "date": "2026-12-11",
+    "opponent": "Reedsburg",
+    "is_home": true
+  },
+  {
+    "team_id": "140103",
+    "school": "Stoughton High School",
+    "sport": "Girls Hockey",
+    "contest_id": "420020",
+    "date": "2026-12-12",
+    "opponent": "Medford Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141968",
+    "school": "Sturgeon Bay High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420246",
+    "date": "2026-12-08",
+    "opponent": "Valders",
+    "is_home": false
+  },
+  {
+    "team_id": "141350",
+    "school": "Sun Prairie East High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417485",
+    "date": "2026-12-08",
+    "opponent": "Janesville Craig",
+    "is_home": false
+  },
+  {
+    "team_id": "147358",
+    "school": "Sun Prairie West High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417603",
+    "date": "2026-12-12",
+    "opponent": "Janesville Craig",
+    "is_home": true
+  },
+  {
+    "team_id": "155613",
+    "school": "Sun Prairie West High School",
+    "sport": "Girls Hockey",
+    "contest_id": "414479",
+    "date": "2026-12-10",
+    "opponent": "Viroqua Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "155613",
+    "school": "Sun Prairie West High School",
+    "sport": "Girls Hockey",
+    "contest_id": "424339",
+    "date": "2026-12-12",
+    "opponent": "University School of Milwaukee Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "142164",
+    "school": "Tri-County High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421825",
+    "date": "2026-12-08",
+    "opponent": "Necedah",
+    "is_home": true
+  },
+  {
+    "team_id": "142164",
+    "school": "Tri-County High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415681",
+    "date": "2026-12-11",
+    "opponent": "Almond-Bancroft",
+    "is_home": true
+  },
+  {
+    "team_id": "142164",
+    "school": "Tri-County High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421906",
+    "date": "2026-12-12",
+    "opponent": "Hilbert",
+    "is_home": true
+  },
+  {
+    "team_id": "142164",
+    "school": "Tri-County High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421908",
+    "date": "2026-12-12",
+    "opponent": "Gresham",
+    "is_home": true
+  },
+  {
+    "team_id": "155647",
+    "school": "Union Grove High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417547",
+    "date": "2026-12-11",
+    "opponent": "Waterford",
+    "is_home": true
+  },
+  {
+    "team_id": "155647",
+    "school": "Union Grove High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417618",
+    "date": "2026-12-12",
+    "opponent": "Kenosha Tremper",
+    "is_home": true
+  },
+  {
+    "team_id": "141878",
+    "school": "Union Grove High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415674",
+    "date": "2026-12-11",
+    "opponent": "Waterford",
+    "is_home": true
+  },
+  {
+    "team_id": "141525",
+    "school": "Valders High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417532",
+    "date": "2026-12-11",
+    "opponent": "Sheboygan Falls",
+    "is_home": true
+  },
+  {
+    "team_id": "141973",
+    "school": "Valders High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420118",
+    "date": "2026-12-07",
+    "opponent": "Kewaunee",
+    "is_home": true
+  },
+  {
+    "team_id": "141973",
+    "school": "Valders High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420246",
+    "date": "2026-12-08",
+    "opponent": "Sturgeon Bay",
+    "is_home": true
+  },
+  {
+    "team_id": "141731",
+    "school": "Valley Christian School",
+    "sport": "Boys Basketball",
+    "contest_id": "423019",
+    "date": "2026-12-11",
+    "opponent": "Green Bay N.E.W. Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "155574",
+    "school": "Viroqua High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424171",
+    "date": "2026-12-12",
+    "opponent": "Antigo/Wittenberg-Birnamwood",
+    "is_home": true
+  },
+  {
+    "team_id": "155617",
+    "school": "Viroqua High School",
+    "sport": "Girls Hockey",
+    "contest_id": "414479",
+    "date": "2026-12-10",
+    "opponent": "Sun Prairie West Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141430",
+    "school": "Waterford High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417547",
+    "date": "2026-12-11",
+    "opponent": "Union Grove",
+    "is_home": false
+  },
+  {
+    "team_id": "141879",
+    "school": "Waterford High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415674",
+    "date": "2026-12-11",
+    "opponent": "Union Grove",
+    "is_home": false
+  },
+  {
+    "team_id": "141879",
+    "school": "Waterford High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415727",
+    "date": "2026-12-12",
+    "opponent": "Racine Case",
+    "is_home": true
+  },
+  {
+    "team_id": "141353",
+    "school": "Watertown High School",
+    "sport": "Boys Basketball",
+    "contest_id": "407544",
+    "date": "2026-12-10",
+    "opponent": "Fort Atkinson",
+    "is_home": false
+  },
+  {
+    "team_id": "141353",
+    "school": "Watertown High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417610",
+    "date": "2026-12-12",
+    "opponent": "Indian Trail",
+    "is_home": false
+  },
+  {
+    "team_id": "141975",
+    "school": "Watertown Luther Prep High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420504",
+    "date": "2026-12-10",
+    "opponent": "Brookfield Academy",
+    "is_home": false
+  },
+  {
+    "team_id": "141431",
+    "school": "Waukesha North High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422979",
+    "date": "2026-12-08",
+    "opponent": "Indian Trail",
+    "is_home": true
+  },
+  {
+    "team_id": "140076",
+    "school": "Waukesha North High School",
+    "sport": "Boys Hockey",
+    "contest_id": "419998",
+    "date": "2026-12-08",
+    "opponent": "University School of Milwaukee",
+    "is_home": false
+  },
+  {
+    "team_id": "140076",
+    "school": "Waukesha North High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424158",
+    "date": "2026-12-09",
+    "opponent": "Beloit Memorial Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "139796",
+    "school": "Waukesha North High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420356",
+    "date": "2026-12-08",
+    "opponent": "Wisconsin Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141354",
+    "school": "Waukesha South High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417615",
+    "date": "2026-12-12",
+    "opponent": "Racine Lutheran",
+    "is_home": false
+  },
+  {
+    "team_id": "141432",
+    "school": "Waunakee School District",
+    "sport": "Boys Basketball",
+    "contest_id": "414443",
+    "date": "2026-12-12",
+    "opponent": "Stevens Point",
+    "is_home": false
+  },
+  {
+    "team_id": "144122",
+    "school": "Waunakee School District",
+    "sport": "Boys Hockey",
+    "contest_id": "414461",
+    "date": "2026-12-10",
+    "opponent": "DeForest Co-op",
+    "is_home": false
+  },
+  {
+    "team_id": "141880",
+    "school": "Waunakee School District",
+    "sport": "Girls Basketball",
+    "contest_id": "414423",
+    "date": "2026-12-11",
+    "opponent": "DeForest",
+    "is_home": false
+  },
+  {
+    "team_id": "147578",
+    "school": "Waunakee School District",
+    "sport": "Girls Wrestling",
+    "contest_id": "424731",
+    "date": "2026-12-11",
+    "opponent": "Belmont/Platteville",
+    "is_home": true
+  },
+  {
+    "team_id": "141433",
+    "school": "Waupaca High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417560",
+    "date": "2026-12-11",
+    "opponent": "Luxemburg-Casco",
+    "is_home": true
+  },
+  {
+    "team_id": "144123",
+    "school": "Waupaca High School",
+    "sport": "Boys Hockey",
+    "contest_id": "424150",
+    "date": "2026-12-08",
+    "opponent": "Rhinelander Co-op",
+    "is_home": true
+  },
+  {
+    "team_id": "144124",
+    "school": "Waupun High School",
+    "sport": "Boys Hockey",
+    "contest_id": "425657",
+    "date": "2026-12-11",
+    "opponent": "Sauk Prairie/Wisconsin Heights",
+    "is_home": true
+  },
+  {
+    "team_id": "141977",
+    "school": "Wautoma High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421814",
+    "date": "2026-12-07",
+    "opponent": "Wild Rose",
+    "is_home": false
+  },
+  {
+    "team_id": "141733",
+    "school": "Wauzeka-Stueben High School",
+    "sport": "Boys Basketball",
+    "contest_id": "420897",
+    "date": "2026-12-08",
+    "opponent": "Kickapoo",
+    "is_home": false
+  },
+  {
+    "team_id": "142167",
+    "school": "Wauzeka-Stueben High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420860",
+    "date": "2026-12-08",
+    "opponent": "Brookwood",
+    "is_home": true
+  },
+  {
+    "team_id": "142167",
+    "school": "Wauzeka-Stueben High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424590",
+    "date": "2026-12-12",
+    "opponent": "Albany/Monticello",
+    "is_home": false
+  },
+  {
+    "team_id": "141624",
+    "school": "Wayland Academy High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424494",
+    "date": "2026-12-08",
+    "opponent": "Central WI Christian",
+    "is_home": false
+  },
+  {
+    "team_id": "141624",
+    "school": "Wayland Academy High School",
+    "sport": "Boys Basketball",
+    "contest_id": "424496",
+    "date": "2026-12-11",
+    "opponent": "Oakfield",
+    "is_home": false
+  },
+  {
+    "team_id": "153843",
+    "school": "Wayland Academy High School",
+    "sport": "Boys Swimming & Diving",
+    "contest_id": "424546",
+    "date": "2026-12-12",
+    "opponent": "Elkhorn Area",
+    "is_home": false
+  },
+  {
+    "team_id": "142071",
+    "school": "Wayland Academy High School",
+    "sport": "Girls Basketball",
+    "contest_id": "424401",
+    "date": "2026-12-08",
+    "opponent": "Central WI Christian",
+    "is_home": false
+  },
+  {
+    "team_id": "141438",
+    "school": "West Bend West High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422977",
+    "date": "2026-12-08",
+    "opponent": "Manitowoc Lutheran",
+    "is_home": true
+  },
+  {
+    "team_id": "141886",
+    "school": "West Bend West High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421829",
+    "date": "2026-12-08",
+    "opponent": "Messmer",
+    "is_home": false
+  },
+  {
+    "team_id": "141439",
+    "school": "West De Pere High School",
+    "sport": "Boys Basketball",
+    "contest_id": "422978",
+    "date": "2026-12-08",
+    "opponent": "Hortonville",
+    "is_home": true
+  },
+  {
+    "team_id": "141530",
+    "school": "West Salem High School",
+    "sport": "Boys Basketball",
+    "contest_id": "419214",
+    "date": "2026-12-11",
+    "opponent": "Holmen",
+    "is_home": true
+  },
+  {
+    "team_id": "141532",
+    "school": "Westfield High School",
+    "sport": "Boys Basketball",
+    "contest_id": "423001",
+    "date": "2026-12-10",
+    "opponent": "Nekoosa",
+    "is_home": true
+  },
+  {
+    "team_id": "141440",
+    "school": "Westosha Central High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417242",
+    "date": "2026-12-08",
+    "opponent": "Burlington",
+    "is_home": false
+  },
+  {
+    "team_id": "141888",
+    "school": "Westosha Central High School",
+    "sport": "Girls Basketball",
+    "contest_id": "415731",
+    "date": "2026-12-12",
+    "opponent": "Franklin",
+    "is_home": false
+  },
+  {
+    "team_id": "141625",
+    "school": "Weyauwega-Fremont High School",
+    "sport": "Boys Basketball",
+    "contest_id": "417522",
+    "date": "2026-12-11",
+    "opponent": "Iola-Scandinavia",
+    "is_home": false
+  },
+  {
+    "team_id": "141981",
+    "school": "Whitewater High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420951",
+    "date": "2026-12-11",
+    "opponent": "East Troy",
+    "is_home": false
+  },
+  {
+    "team_id": "141890",
+    "school": "Whitnall High School",
+    "sport": "Girls Basketball",
+    "contest_id": "420297",
+    "date": "2026-12-11",
+    "opponent": "Augustine Prep South",
+    "is_home": true
+  },
+  {
+    "team_id": "142169",
+    "school": "Wild Rose High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421814",
+    "date": "2026-12-07",
+    "opponent": "Wautoma",
+    "is_home": true
+  },
+  {
+    "team_id": "142170",
+    "school": "Williams Bay High School",
+    "sport": "Girls Basketball",
+    "contest_id": "419323",
+    "date": "2026-12-07",
+    "opponent": "Parkview",
+    "is_home": false
+  },
+  {
+    "team_id": "142170",
+    "school": "Williams Bay High School",
+    "sport": "Girls Basketball",
+    "contest_id": "421877",
+    "date": "2026-12-11",
+    "opponent": "University Lake School Co-op",
     "is_home": false
   },
   {
     "team_id": "140110",
     "school": "Xavier High School",
     "sport": "Girls Hockey",
-    "contest_id": "424331",
-    "date": "2026-12-04",
-    "opponent": "University School of Milwaukee Co-op",
+    "contest_id": "424535",
+    "date": "2026-12-11",
+    "opponent": "Silver Bay High School",
+    "is_home": false
+  },
+  {
+    "team_id": "140110",
+    "school": "Xavier High School",
+    "sport": "Girls Hockey",
+    "contest_id": "424536",
+    "date": "2026-12-12",
+    "opponent": "Hutchinson",
     "is_home": false
   }
 ]
