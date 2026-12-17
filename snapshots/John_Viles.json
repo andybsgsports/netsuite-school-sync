@@ -1,6 +1,6 @@
 {
   "rep": "John Viles",
-  "updated": "2026-12-16T12:57:23.391533Z",
+  "updated": "2026-12-17T07:48:56.057947Z",
   "records": [
     {
       "school": "Cambria Friesland High School",
@@ -6892,19 +6892,19 @@
     },
     {
       "school": "Valley Christian School",
+      "email": "bbirr@vcneenah.com",
+      "role": "Head Coach",
+      "sport": "Boys Football 8-Player",
+      "first": "Ben",
+      "last": "Birr"
+    },
+    {
+      "school": "Valley Christian School",
       "email": "chevee2@yahoo.com",
       "role": "Head Coach",
       "sport": "Boys & Girls Track and Field",
       "first": "Trevor",
       "last": "Kehoe"
-    },
-    {
-      "school": "Valley Christian School",
-      "email": "dbirr@vcoshkosh.com",
-      "role": "Head Coach",
-      "sport": "Boys Football 8-Player",
-      "first": "Dan",
-      "last": "Birr"
     },
     {
       "school": "Valley Christian School",
