@@ -1,6 +1,6 @@
 {
   "rep": "Andrew Murray",
-  "updated": "2026-12-21T07:46:08.017345Z",
+  "updated": "2026-12-22T07:53:45.818385Z",
   "records": [
     {
       "school": "Auburn High School",
@@ -10236,14 +10236,6 @@
     },
     {
       "school": "Racine St. Catherine's High School",
-      "email": "gschumacher@sienacatholicschools.org",
-      "role": "Principal",
-      "sport": "",
-      "first": "Gloria",
-      "last": "Schumacher"
-    },
-    {
-      "school": "Racine St. Catherine's High School",
       "email": "jerome.king@rusd.org",
       "role": "Head Coach",
       "sport": "Girls Basketball",
@@ -10297,6 +10289,14 @@
       "sport": "Boys & Girls Cross Country",
       "first": "Tom",
       "last": "Scheller"
+    },
+    {
+      "school": "Racine St. Catherine's High School",
+      "email": "zprideaux@saintcats.org",
+      "role": "Principal",
+      "sport": "",
+      "first": "Zach",
+      "last": "Prideaux"
     },
     {
       "school": "Racine St. Catherine's High School",
