@@ -1,6 +1,6 @@
 {
   "rep": "Kyle Loughrin",
-  "updated": "2026-12-22T07:58:08.114190Z",
+  "updated": "2026-12-23T07:49:14.040365Z",
   "records": [
     {
       "school": "Algoma High School",
@@ -6844,14 +6844,6 @@
     },
     {
       "school": "Notre Dame Academy High School",
-      "email": "mirao19@yahoo.com",
-      "role": "Head Coach",
-      "sport": "Boys Hockey",
-      "first": "Silverio",
-      "last": "Mirao"
-    },
-    {
-      "school": "Notre Dame Academy High School",
       "email": "mjrader4@yahoo.com",
       "role": "Head Coach",
       "sport": "Boys Football",
@@ -6929,6 +6921,14 @@
       "sport": "Boys & Girls Tennis",
       "first": "Paul",
       "last": "Miller"
+    },
+    {
+      "school": "Notre Dame Academy High School",
+      "email": "smirao19@yahoo.com",
+      "role": "Head Coach",
+      "sport": "Boys Hockey",
+      "first": "Silverio",
+      "last": "Mirao"
     },
     {
       "school": "Notre Dame Academy High School",
@@ -8308,14 +8308,6 @@
     },
     {
       "school": "Southern Door High School",
-      "email": "adeguelle@sdsd.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Girls Volleyball",
-      "first": "Allie",
-      "last": "Deguelle"
-    },
-    {
-      "school": "Southern Door High School",
       "email": "apaplham@sdsd.k12.wi.us",
       "role": "AD Admin Assistant",
       "sport": "",
@@ -8327,6 +8319,14 @@
       "email": "bkline@sdsd.k12.wi.us",
       "role": "Athletic Director",
       "sport": "",
+      "first": "Ben",
+      "last": "Kline"
+    },
+    {
+      "school": "Southern Door High School",
+      "email": "bkline@sdsd.k12.wi.us",
+      "role": "Head Coach",
+      "sport": "Boys Football",
       "first": "Ben",
       "last": "Kline"
     },
@@ -8396,25 +8396,9 @@
     },
     {
       "school": "Southern Door High School",
-      "email": "sjeanquart@sdsd.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Girls Softball",
-      "first": "Sara",
-      "last": "Jeanquart"
-    },
-    {
-      "school": "Southern Door High School",
       "email": "smallien@sdsd.k12.wi.us",
       "role": "Head Coach",
       "sport": "Boys & Girls Track and Field",
-      "first": "Scott",
-      "last": "Mallien"
-    },
-    {
-      "school": "Southern Door High School",
-      "email": "smallien@sdsd.k12.wi.us",
-      "role": "Head Coach",
-      "sport": "Boys Football",
       "first": "Scott",
       "last": "Mallien"
     },
