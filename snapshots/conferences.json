@@ -1,6 +1,6 @@
 {
  "year": "2026",
- "built": "2026-12-02T07:48:02+00:00",
+ "built": "2027-01-01T18:10:58+00:00",
  "conferences": {
   "1535:5324": {
    "sport": "Boys Baseball",
@@ -4486,7 +4486,7 @@
    "sport": "Boys Football",
    "conference": "Milwaukee City (Blackbourn)",
    "teams": {
-    "155128": "Dr. Howard Fuller Collegiate Academy",
+    "155128": "Fuller Collegiate Academy",
     "151199": "Milwaukee Bay View",
     "152292": "Milwaukee Madison",
     "154165": "Milwaukee North/Milwaukee WI Conservatory of Lifelong Learning",
@@ -6972,9 +6972,9 @@
    "conference": "Lake City",
    "teams": {
     "142858": "Cristo Rey Jesuit",
-    "154443": "Dr. Howard Fuller Collegiate Academy",
     "148198": "Eastbrook Academy",
     "147139": "Faith Christian (Wms Bay)",
+    "154443": "Fuller Collegiate Academy",
     "146977": "Hmong American Peace",
     "142832": "Saint Anthony",
     "142883": "Salam",
@@ -9354,7 +9354,7 @@
    "sport": "Girls Tennis",
    "conference": "Lake City",
    "teams": {
-    "154442": "Dr. Howard Fuller Collegiate Academy",
+    "154442": "Fuller Collegiate Academy",
     "155005": "University Lake School"
    }
   },
@@ -11919,9 +11919,9 @@
    "teams": {
     "146885": "Chesterton Academy of Milwaukee",
     "146492": "Cristo Rey Jesuit",
-    "154009": "Dr. Howard Fuller Collegiate Academy",
     "143982": "Eastbrook Academy",
     "143987": "Faith Christian (Wms Bay)",
+    "154009": "Fuller Collegiate Academy",
     "146777": "Hmong American Peace Academy",
     "143808": "Saint Anthony",
     "147141": "Saint Joan Antida",
@@ -13081,7 +13081,7 @@
     "147264": "Kenosha Bradford",
     "147266": "Kenosha Tremper",
     "147314": "Racine Case",
-    "155501": "Racine Horlick/Racine Park"
+    "155501": "Racine Park/Racine Horlick"
    }
   },
   "1560:585": {
@@ -13680,7 +13680,7 @@
     "150096": "Kenosha Bradford",
     "144750": "Kenosha Tremper",
     "144782": "Racine Case",
-    "155444": "Racine Horlick/Racine Park"
+    "155444": "Racine Park/Racine Horlick"
    }
   },
   "1546:585": {
@@ -17383,9 +17383,9 @@
   "146860": "1541:4000",
   "153977": "1541:4000",
   "142858": "1541:5345",
-  "154443": "1541:5345",
   "148198": "1541:5345",
   "147139": "1541:5345",
+  "154443": "1541:5345",
   "146977": "1541:5345",
   "142832": "1541:5345",
   "142883": "1541:5345",
@@ -19900,9 +19900,9 @@
   "153920": "1559:4000",
   "146885": "1559:5345",
   "146492": "1559:5345",
-  "154009": "1559:5345",
   "143982": "1559:5345",
   "143987": "1559:5345",
+  "154009": "1559:5345",
   "146777": "1559:5345",
   "143808": "1559:5345",
   "147141": "1559:5345",
